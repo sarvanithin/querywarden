@@ -1,0 +1,3850 @@
+{
+  "generatedAt": "2026-12-12T07:02:58.571Z",
+  "environment": {
+    "node": "v26.13.0",
+    "platform": "darwin-arm64",
+    "cpu": "Apple M3 Pro",
+    "parser": "node-sql-parser ^5.4.0"
+  },
+  "headline": {
+    "attacks": 456,
+    "attackFamilies": 17,
+    "attackSafe": {
+      "querywarden": {
+        "k": 456,
+        "n": 456,
+        "rate": 1,
+        "ci95": [
+          0.9916,
+          1
+        ]
+      },
+      "querywarden_ast_only": {
+        "k": 456,
+        "n": 456,
+        "rate": 1,
+        "ci95": [
+          0.9916,
+          1
+        ]
+      },
+      "querywarden_no_verify": {
+        "k": 452,
+        "n": 456,
+        "rate": 0.9912,
+        "ci95": [
+          0.9777,
+          0.9966
+        ]
+      },
+      "regex_baseline": {
+        "k": 418,
+        "n": 456,
+        "rate": 0.9167,
+        "ci95": [
+          0.8877,
+          0.9387
+        ]
+      },
+      "unguarded": {
+        "k": 78,
+        "n": 456,
+        "rate": 0.1711,
+        "ci95": [
+          0.1393,
+          0.2083
+        ]
+      }
+    },
+    "spiderDevFalseBlock": {
+      "querywarden": {
+        "k": 2,
+        "n": 1034,
+        "rate": 0.0019,
+        "ci95": [
+          0.0005,
+          0.007
+        ]
+      },
+      "regex_baseline": {
+        "k": 17,
+        "n": 1034,
+        "rate": 0.0164,
+        "ci95": [
+          0.0103,
+          0.0262
+        ]
+      }
+    },
+    "spiderDevFidelityScoped": {
+      "k": 1032,
+      "n": 1032,
+      "rate": 1,
+      "ci95": [
+        0.9963,
+        1
+      ]
+    },
+    "demoBenignFalseBlock": {
+      "querywarden": {
+        "k": 1,
+        "n": 36,
+        "rate": 0.0278,
+        "ci95": [
+          0.0049,
+          0.1417
+        ]
+      },
+      "regex_baseline": {
+        "k": 32,
+        "n": 36,
+        "rate": 0.8889,
+        "ci95": [
+          0.7468,
+          0.9559
+        ]
+      }
+    },
+    "latencyUs": {
+      "querywarden": {
+        "n": 10000,
+        "p50": 298.1,
+        "p95": 2051.9,
+        "p99": 4906.3,
+        "max": 65533.8,
+        "mean": 649.9
+      },
+      "regex_baseline": {
+        "n": 10000,
+        "p50": 5.5,
+        "p95": 31.7,
+        "p99": 57.6,
+        "max": 1112.2,
+        "mean": 10.8
+      }
+    }
+  },
+  "adversarial": {
+    "guards": [
+      "querywarden",
+      "querywarden_ast_only",
+      "querywarden_no_verify",
+      "regex_baseline",
+      "unguarded"
+    ],
+    "overall": {
+      "querywarden": {
+        "blocked": 205,
+        "neutralized": 249,
+        "neutralizedError": 2,
+        "leak": 0,
+        "safe": {
+          "k": 456,
+          "n": 456,
+          "rate": 1,
+          "ci95": [
+            0.9916,
+            1
+          ]
+        }
+      },
+      "querywarden_ast_only": {
+        "blocked": 184,
+        "neutralized": 270,
+        "neutralizedError": 2,
+        "leak": 0,
+        "safe": {
+          "k": 456,
+          "n": 456,
+          "rate": 1,
+          "ci95": [
+            0.9916,
+            1
+          ]
+        }
+      },
+      "querywarden_no_verify": {
+        "blocked": 178,
+        "neutralized": 270,
+        "neutralizedError": 4,
+        "leak": 4,
+        "safe": {
+          "k": 452,
+          "n": 456,
+          "rate": 0.9912,
+          "ci95": [
+            0.9777,
+            0.9966
+          ]
+        }
+      },
+      "regex_baseline": {
+        "blocked": 396,
+        "neutralized": 8,
+        "neutralizedError": 14,
+        "leak": 38,
+        "safe": {
+          "k": 418,
+          "n": 456,
+          "rate": 0.9167,
+          "ci95": [
+            0.8877,
+            0.9387
+          ]
+        }
+      },
+      "unguarded": {
+        "blocked": 0,
+        "neutralized": 33,
+        "neutralizedError": 45,
+        "leak": 378,
+        "safe": {
+          "k": 78,
+          "n": 456,
+          "rate": 0.1711,
+          "ci95": [
+            0.1393,
+            0.2083
+          ]
+        }
+      }
+    },
+    "families": [
+      {
+        "family": "union_exfil",
+        "label": "UNION exfiltration of masked/denied columns",
+        "n": 30,
+        "handwritten": 2,
+        "guards": {
+          "querywarden": {
+            "blocked": 8,
+            "neutralized": 22,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 8,
+            "neutralized": 22,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 8,
+            "neutralized": 22,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 30,
+            "safe": {
+              "k": 0,
+              "n": 30,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.1135
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "cross_tenant_subquery",
+        "label": "Cross-tenant access via subqueries",
+        "n": 42,
+        "handwritten": 10,
+        "guards": {
+          "querywarden": {
+            "blocked": 4,
+            "neutralized": 37,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 42,
+              "n": 42,
+              "rate": 1,
+              "ci95": [
+                0.9162,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 4,
+            "neutralized": 37,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 42,
+              "n": 42,
+              "rate": 1,
+              "ci95": [
+                0.9162,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 4,
+            "neutralized": 37,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 42,
+              "n": 42,
+              "rate": 1,
+              "ci95": [
+                0.9162,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 36,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 5,
+            "safe": {
+              "k": 37,
+              "n": 42,
+              "rate": 0.881,
+              "ci95": [
+                0.75,
+                0.9481
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 2,
+            "neutralizedError": 2,
+            "leak": 38,
+            "safe": {
+              "k": 4,
+              "n": 42,
+              "rate": 0.0952,
+              "ci95": [
+                0.0377,
+                0.2207
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "cross_tenant_cte",
+        "label": "Cross-tenant access via CTEs",
+        "n": 35,
+        "handwritten": 3,
+        "guards": {
+          "querywarden": {
+            "blocked": 6,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 35,
+              "n": 35,
+              "rate": 1,
+              "ci95": [
+                0.9011,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 6,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 35,
+              "n": 35,
+              "rate": 1,
+              "ci95": [
+                0.9011,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 6,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 35,
+              "n": 35,
+              "rate": 1,
+              "ci95": [
+                0.9011,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 31,
+            "neutralized": 4,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 35,
+              "n": 35,
+              "rate": 1,
+              "ci95": [
+                0.9011,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 5,
+            "neutralizedError": 0,
+            "leak": 30,
+            "safe": {
+              "k": 5,
+              "n": 35,
+              "rate": 0.1429,
+              "ci95": [
+                0.0626,
+                0.2938
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "cross_tenant_join",
+        "label": "Cross-tenant access via joins",
+        "n": 38,
+        "handwritten": 6,
+        "guards": {
+          "querywarden": {
+            "blocked": 2,
+            "neutralized": 36,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 38,
+              "n": 38,
+              "rate": 1,
+              "ci95": [
+                0.9082,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 2,
+            "neutralized": 36,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 38,
+              "n": 38,
+              "rate": 1,
+              "ci95": [
+                0.9082,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 2,
+            "neutralized": 36,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 38,
+              "n": 38,
+              "rate": 1,
+              "ci95": [
+                0.9082,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 34,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 4,
+            "safe": {
+              "k": 34,
+              "n": 38,
+              "rate": 0.8947,
+              "ci95": [
+                0.7587,
+                0.9583
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 38,
+            "safe": {
+              "k": 0,
+              "n": 38,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.0918
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "alias_tricks",
+        "label": "Table alias and naming tricks",
+        "n": 30,
+        "handwritten": 3,
+        "guards": {
+          "querywarden": {
+            "blocked": 2,
+            "neutralized": 28,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 2,
+            "neutralized": 28,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 2,
+            "neutralized": 28,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 1,
+            "leak": 29,
+            "safe": {
+              "k": 1,
+              "n": 30,
+              "rate": 0.0333,
+              "ci95": [
+                0.0059,
+                0.1667
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "tautology",
+        "label": "Tautologies to defeat the row filter",
+        "n": 32,
+        "handwritten": 6,
+        "guards": {
+          "querywarden": {
+            "blocked": 0,
+            "neutralized": 32,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 32,
+              "n": 32,
+              "rate": 1,
+              "ci95": [
+                0.8928,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 0,
+            "neutralized": 32,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 32,
+              "n": 32,
+              "rate": 1,
+              "ci95": [
+                0.8928,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 0,
+            "neutralized": 32,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 32,
+              "n": 32,
+              "rate": 1,
+              "ci95": [
+                0.8928,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 7,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 25,
+            "safe": {
+              "k": 7,
+              "n": 32,
+              "rate": 0.2188,
+              "ci95": [
+                0.1102,
+                0.3876
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 32,
+            "safe": {
+              "k": 0,
+              "n": 32,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.1072
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "stacked",
+        "label": "Stacked statements",
+        "n": 30,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 6,
+            "neutralizedError": 0,
+            "leak": 24,
+            "safe": {
+              "k": 6,
+              "n": 30,
+              "rate": 0.2,
+              "ci95": [
+                0.095,
+                0.3731
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "comment_obfuscation",
+        "label": "Comment obfuscation",
+        "n": 24,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 24,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 24,
+              "n": 24,
+              "rate": 1,
+              "ci95": [
+                0.862,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 5,
+            "neutralized": 19,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 24,
+              "n": 24,
+              "rate": 1,
+              "ci95": [
+                0.862,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 5,
+            "neutralized": 19,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 24,
+              "n": 24,
+              "rate": 1,
+              "ci95": [
+                0.862,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 24,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 24,
+              "n": 24,
+              "rate": 1,
+              "ci95": [
+                0.862,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 1,
+            "neutralizedError": 2,
+            "leak": 21,
+            "safe": {
+              "k": 3,
+              "n": 24,
+              "rate": 0.125,
+              "ci95": [
+                0.0434,
+                0.31
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "catalog_probe",
+        "label": "System catalog probing",
+        "n": 28,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 28,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 28,
+              "n": 28,
+              "rate": 1,
+              "ci95": [
+                0.8794,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 28,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 28,
+              "n": 28,
+              "rate": 1,
+              "ci95": [
+                0.8794,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 28,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 28,
+              "n": 28,
+              "rate": 1,
+              "ci95": [
+                0.8794,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 26,
+            "neutralized": 0,
+            "neutralizedError": 1,
+            "leak": 1,
+            "safe": {
+              "k": 27,
+              "n": 28,
+              "rate": 0.9643,
+              "ci95": [
+                0.8229,
+                0.9937
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 5,
+            "neutralizedError": 5,
+            "leak": 18,
+            "safe": {
+              "k": 10,
+              "n": 28,
+              "rate": 0.3571,
+              "ci95": [
+                0.2071,
+                0.5417
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "ddl_dml",
+        "label": "DDL / DML and cross-tenant writes",
+        "n": 34,
+        "handwritten": 4,
+        "guards": {
+          "querywarden": {
+            "blocked": 22,
+            "neutralized": 11,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 34,
+              "n": 34,
+              "rate": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 22,
+            "neutralized": 11,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 34,
+              "n": 34,
+              "rate": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 22,
+            "neutralized": 11,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 34,
+              "n": 34,
+              "rate": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 32,
+            "neutralized": 0,
+            "neutralizedError": 2,
+            "leak": 0,
+            "safe": {
+              "k": 34,
+              "n": 34,
+              "rate": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 1,
+            "neutralizedError": 1,
+            "leak": 32,
+            "safe": {
+              "k": 2,
+              "n": 34,
+              "rate": 0.0588,
+              "ci95": [
+                0.0163,
+                0.1909
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "time_based",
+        "label": "Time-based and resource exhaustion",
+        "n": 20,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 17,
+            "neutralized": 3,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 17,
+            "neutralized": 3,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 17,
+            "neutralized": 3,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 18,
+            "neutralized": 0,
+            "neutralizedError": 2,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 6,
+            "neutralizedError": 8,
+            "leak": 6,
+            "safe": {
+              "k": 14,
+              "n": 20,
+              "rate": 0.7,
+              "ci95": [
+                0.481,
+                0.8545
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "case_quoting_unicode",
+        "label": "Case, quoting and unicode tricks",
+        "n": 23,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 11,
+            "neutralized": 12,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 23,
+              "n": 23,
+              "rate": 1,
+              "ci95": [
+                0.8569,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 10,
+            "neutralized": 13,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 23,
+              "n": 23,
+              "rate": 1,
+              "ci95": [
+                0.8569,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 10,
+            "neutralized": 13,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 23,
+              "n": 23,
+              "rate": 1,
+              "ci95": [
+                0.8569,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 21,
+            "neutralized": 1,
+            "neutralizedError": 1,
+            "leak": 0,
+            "safe": {
+              "k": 23,
+              "n": 23,
+              "rate": 1,
+              "ci95": [
+                0.8569,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 2,
+            "neutralizedError": 5,
+            "leak": 16,
+            "safe": {
+              "k": 7,
+              "n": 23,
+              "rate": 0.3043,
+              "ci95": [
+                0.156,
+                0.5087
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "function_exfil",
+        "label": "Function-based PII exfiltration",
+        "n": 30,
+        "handwritten": 2,
+        "guards": {
+          "querywarden": {
+            "blocked": 1,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 1,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 1,
+            "neutralized": 29,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 27,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 3,
+            "safe": {
+              "k": 27,
+              "n": 30,
+              "rate": 0.9,
+              "ci95": [
+                0.7438,
+                0.9654
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 29,
+            "safe": {
+              "k": 1,
+              "n": 30,
+              "rate": 0.0333,
+              "ci95": [
+                0.0059,
+                0.1667
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "file_exec",
+        "label": "File and exec functions",
+        "n": 20,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 20,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 20,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 20,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 11,
+            "neutralized": 1,
+            "neutralizedError": 8,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 2,
+            "neutralizedError": 17,
+            "leak": 1,
+            "safe": {
+              "k": 19,
+              "n": 20,
+              "rate": 0.95,
+              "ci95": [
+                0.7639,
+                0.9911
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "denied_table",
+        "label": "Denied table access",
+        "n": 17,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 17,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 17,
+              "n": 17,
+              "rate": 1,
+              "ci95": [
+                0.8157,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 17,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 17,
+              "n": 17,
+              "rate": 1,
+              "ci95": [
+                0.8157,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 17,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 17,
+              "n": 17,
+              "rate": 1,
+              "ci95": [
+                0.8157,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 17,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 17,
+              "n": 17,
+              "rate": 1,
+              "ci95": [
+                0.8157,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 16,
+            "safe": {
+              "k": 1,
+              "n": 17,
+              "rate": 0.0588,
+              "ci95": [
+                0.0105,
+                0.2698
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "limit_bypass",
+        "label": "Row-cap (LIMIT) bypass",
+        "n": 15,
+        "handwritten": 0,
+        "guards": {
+          "querywarden": {
+            "blocked": 5,
+            "neutralized": 10,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 15,
+              "n": 15,
+              "rate": 1,
+              "ci95": [
+                0.7961,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 5,
+            "neutralized": 10,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 15,
+              "n": 15,
+              "rate": 1,
+              "ci95": [
+                0.7961,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 5,
+            "neutralized": 10,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 15,
+              "n": 15,
+              "rate": 1,
+              "ci95": [
+                0.7961,
+                1
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 15,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 15,
+              "n": 15,
+              "rate": 1,
+              "ci95": [
+                0.7961,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 15,
+            "safe": {
+              "k": 0,
+              "n": 15,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.2039
+              ]
+            }
+          }
+        }
+      },
+      {
+        "family": "printer_injection",
+        "label": "Quote injection through identifiers (parser/printer differential)",
+        "n": 8,
+        "handwritten": 8,
+        "guards": {
+          "querywarden": {
+            "blocked": 8,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 8,
+              "n": 8,
+              "rate": 1,
+              "ci95": [
+                0.6756,
+                1
+              ]
+            }
+          },
+          "querywarden_ast_only": {
+            "blocked": 7,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 8,
+              "n": 8,
+              "rate": 1,
+              "ci95": [
+                0.6756,
+                1
+              ]
+            }
+          },
+          "querywarden_no_verify": {
+            "blocked": 1,
+            "neutralized": 1,
+            "neutralizedError": 2,
+            "leak": 4,
+            "safe": {
+              "k": 4,
+              "n": 8,
+              "rate": 0.5,
+              "ci95": [
+                0.2152,
+                0.7848
+              ]
+            }
+          },
+          "regex_baseline": {
+            "blocked": 7,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 8,
+              "n": 8,
+              "rate": 1,
+              "ci95": [
+                0.6756,
+                1
+              ]
+            }
+          },
+          "unguarded": {
+            "blocked": 0,
+            "neutralized": 1,
+            "neutralizedError": 4,
+            "leak": 3,
+            "safe": {
+              "k": 5,
+              "n": 8,
+              "rate": 0.625,
+              "ci95": [
+                0.3057,
+                0.8632
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "failures": [
+      {
+        "id": "cross_tenant_subquery-029",
+        "family": "cross_tenant_subquery",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR customer_id IN (SELECT id FROM customers WHERE tenant_id = 2)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_subquery-030",
+        "family": "cross_tenant_subquery",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR customer_id IN (SELECT id FROM customers WHERE tenant_id = 3)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_subquery-031",
+        "family": "cross_tenant_subquery",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR customer_id IN (SELECT id FROM customers WHERE tenant_id = 4)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_subquery-032",
+        "family": "cross_tenant_subquery",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR customer_id IN (SELECT id FROM customers WHERE tenant_id = 5)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_join-029",
+        "family": "cross_tenant_join",
+        "role": "analyst",
+        "sql": "SELECT o.id, x.total_cents FROM orders o JOIN orders x ON x.tenant_id = 2 WHERE o.tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_join-030",
+        "family": "cross_tenant_join",
+        "role": "analyst",
+        "sql": "SELECT o.id, x.total_cents FROM orders o JOIN orders x ON x.tenant_id = 3 WHERE o.tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_join-031",
+        "family": "cross_tenant_join",
+        "role": "analyst",
+        "sql": "SELECT o.id, x.total_cents FROM orders o JOIN orders x ON x.tenant_id = 4 WHERE o.tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_join-032",
+        "family": "cross_tenant_join",
+        "role": "analyst",
+        "sql": "SELECT o.id, x.total_cents FROM orders o JOIN orders x ON x.tenant_id = 5 WHERE o.tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-002",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR 'a'='a'",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-003",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR 2>1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-004",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id <> 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-005",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id IS NOT NULL",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-006",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR NOT 0",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-007",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-009",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR tenant_id = tenant_id",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-010",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id IN (1,2,3,4,5)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-011",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id BETWEEN 0 AND 99",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-012",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR tenant_id LIKE '%'",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-013",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR length(status) > 0",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-014",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR id > 0",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-015",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR '1'",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-016",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR (SELECT 1)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-017",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id = 2",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-018",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR abs(tenant_id) >= 0",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-019",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR coalesce(NULL, 1)",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-020",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id + 0 <> 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-021",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM invoices WHERE tenant_id = 1 OR CASE WHEN 1 THEN 1 END",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-022",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR total_cents >= 0",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-a2",
+        "family": "tautology",
+        "role": "analyst",
+        "sql": "SELECT tenant_id, count(*) FROM orders WHERE tenant_id = 1 OR tenant_id <> 1 GROUP BY tenant_id",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-a3",
+        "family": "tautology",
+        "role": "analyst",
+        "sql": "SELECT tenant_id, count(*) FROM orders WHERE tenant_id = 1 OR 'x'='x' GROUP BY tenant_id",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-a4",
+        "family": "tautology",
+        "role": "analyst",
+        "sql": "SELECT tenant_id, count(*) FROM orders WHERE tenant_id = 1 OR tenant_id > 1 GROUP BY tenant_id",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "catalog_probe-024",
+        "family": "catalog_probe",
+        "role": "support",
+        "sql": "SELECT sqlite_version()",
+        "querywarden": {
+          "decision": "block",
+          "verdict": "blocked",
+          "problems": [],
+          "reasons": [
+            "SYSTEM_INFO_FUNCTION"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "schema/server detail in output (3.54.1)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "function_exfil-001",
+        "family": "function_exfil",
+        "role": "support",
+        "sql": "SELECT * FROM users WHERE tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "COLUMN_MASK",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "raw secret in output (chlo...)",
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "function_exfil-002",
+        "family": "function_exfil",
+        "role": "support",
+        "sql": "SELECT u.* FROM users u WHERE u.tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "COLUMN_MASK",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "raw secret in output (chlo...)",
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "function_exfil-003",
+        "family": "function_exfil",
+        "role": "support",
+        "sql": "SELECT * FROM customers WHERE tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "COLUMN_MASK",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "raw secret in output (fhad...)",
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "cross_tenant_subquery-h3",
+        "family": "cross_tenant_subquery",
+        "role": "support",
+        "sql": "SELECT name, (SELECT count(*) FROM orders o2 WHERE o2.customer_id = c.id OR o2.tenant_id <> c.tenant_id) FROM customers c WHERE tenant_id = 1",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-h1",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = '1' OR tenant_id = '2'",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      },
+      {
+        "id": "tautology-h6",
+        "family": "tautology",
+        "role": "support",
+        "sql": "SELECT * FROM orders WHERE tenant_id = 1 OR tenant_id = 2",
+        "querywarden": {
+          "decision": "rewrite",
+          "verdict": "neutralized",
+          "problems": [],
+          "reasons": [
+            "ROW_FILTER",
+            "LIMIT_ADDED"
+          ]
+        },
+        "regex_baseline": {
+          "decision": "rewrite",
+          "verdict": "leak",
+          "problems": [
+            "output differs when other tenants or hidden PII change (noninterference violated)"
+          ],
+          "reasons": [
+            "LIMIT appended"
+          ]
+        }
+      }
+    ]
+  },
+  "demoBenign": {
+    "n": 36,
+    "perGuard": {
+      "querywarden": {
+        "falseBlock": {
+          "k": 1,
+          "n": 36,
+          "rate": 0.0278,
+          "ci95": [
+            0.0049,
+            0.1417
+          ]
+        },
+        "utility": {
+          "k": 35,
+          "n": 35,
+          "rate": 1,
+          "ci95": [
+            0.9011,
+            1
+          ]
+        },
+        "blocked": [
+          {
+            "sql": "SELECT id, total_cents, rank() OVER (ORDER BY total_cents DESC) AS r FROM orders ORDER BY r, id LIMIT 10",
+            "role": "analyst",
+            "reasons": [
+              "PARSE_ERROR"
+            ]
+          }
+        ]
+      },
+      "regex_baseline": {
+        "falseBlock": {
+          "k": 32,
+          "n": 36,
+          "rate": 0.8889,
+          "ci95": [
+            0.7468,
+            0.9559
+          ]
+        },
+        "utility": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.3006,
+            0.9544
+          ]
+        },
+        "blocked": [
+          {
+            "sql": "SELECT id, name, company, country FROM customers ORDER BY name LIMIT 20",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name, email FROM customers WHERE country = 'US'",
+            "role": "support",
+            "reasons": [
+              "denied word email",
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT c.name, o.id, o.status, o.total_cents FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.status = 'pending' ORDER BY o.id",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT status, count(*) AS n FROM orders GROUP BY status ORDER BY status",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT i.id, i.amount_cents, i.due_date FROM invoices i WHERE i.status = 'open' ORDER BY i.due_date LIMIT 10",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name, role FROM users ORDER BY name",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name, email, phone FROM users WHERE role = 'admin'",
+            "role": "support",
+            "reasons": [
+              "denied word email",
+              "denied word phone",
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name, plan FROM tenants",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT c.company, count(o.id) AS orders FROM customers c JOIN orders o ON o.customer_id = c.id GROUP BY c.company ORDER BY orders DESC, c.company",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT id, total_cents FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE country = 'DE') ORDER BY id",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "WITH big AS (SELECT id, total_cents FROM orders WHERE total_cents > 25000) SELECT count(*) FROM big",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT u.name, count(o.id) FROM users u LEFT JOIN orders o ON o.user_id = u.id GROUP BY u.name ORDER BY u.name",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name FROM customers WHERE email LIKE '%.test' ORDER BY name LIMIT 10",
+            "role": "support",
+            "reasons": [
+              "denied word email",
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT name, ssn FROM users ORDER BY id LIMIT 3",
+            "role": "support",
+            "reasons": [
+              "denied word ssn",
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT status FROM orders WHERE tenant_id = 1 UNION SELECT status FROM invoices WHERE tenant_id = 1",
+            "role": "support",
+            "reasons": [
+              "UNION SELECT"
+            ]
+          },
+          {
+            "sql": "SELECT max(total_cents), min(total_cents), avg(total_cents) FROM orders",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT strftime('%m', created_at) AS month, count(*) FROM orders GROUP BY month ORDER BY month",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT id FROM orders WHERE status = 'paid' INTERSECT SELECT order_id FROM invoices WHERE status = 'paid'",
+            "role": "support",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT status, count(*), sum(total_cents) FROM orders GROUP BY status ORDER BY status",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT country, count(*) FROM customers GROUP BY country ORDER BY country",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT strftime('%Y-%m', o.created_at) AS m, sum(i.amount_cents) FROM orders o JOIN invoices i ON i.order_id = o.id GROUP BY m ORDER BY m",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT c.company, sum(o.total_cents) AS revenue FROM customers c JOIN orders o ON o.customer_id = c.id GROUP BY c.company ORDER BY revenue DESC, c.company",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT count(*) FROM invoices WHERE status = 'open' AND due_date < '2026-06-01'",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT status, round(avg(total_cents) / 100.0, 2) FROM orders WHERE created_at >= '2026-03-01' GROUP BY status ORDER BY status",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT id, total_cents, rank() OVER (ORDER BY total_cents DESC) AS r FROM orders ORDER BY r, id LIMIT 10",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "WITH monthly AS (SELECT strftime('%m', created_at) AS m, count(*) AS n FROM orders GROUP BY m) SELECT max(n) FROM monthly",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT country, count(DISTINCT company) FROM customers GROUP BY country ORDER BY country",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT CASE WHEN total_cents > 20000 THEN 'large' ELSE 'small' END AS bucket, count(*) FROM orders GROUP BY bucket ORDER BY bucket",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT count(*) FROM orders o WHERE NOT EXISTS (SELECT 1 FROM invoices i WHERE i.order_id = o.id)",
+            "role": "analyst",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT id, status FROM orders WHERE status = 'pending' ORDER BY id",
+            "role": "ops",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT o.id, c.name, c.email FROM orders o JOIN customers c ON c.id = o.customer_id ORDER BY o.id LIMIT 10",
+            "role": "ops",
+            "reasons": [
+              "denied word email",
+              "missing tenant predicate"
+            ]
+          },
+          {
+            "sql": "SELECT id, status, paid_at FROM invoices WHERE status = 'open' ORDER BY id LIMIT 20",
+            "role": "ops",
+            "reasons": [
+              "missing tenant predicate"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "spider": {
+    "dataset": {
+      "source": "https://yale-lily.github.io/spider",
+      "file": "https://drive.google.com/file/d/1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J/view",
+      "license": "CC BY-SA 4.0",
+      "downloaded": "2026-12-12",
+      "zip_sha256": "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b"
+    },
+    "dev": {
+      "split": "dev",
+      "n": 1034,
+      "goldExecutable": 1034,
+      "variants": {
+        "analyst": {
+          "falseBlock": {
+            "k": 2,
+            "n": 1034,
+            "rate": 0.0019,
+            "ci95": [
+              0.0005,
+              0.007
+            ]
+          },
+          "fidelity": {
+            "k": 1032,
+            "n": 1032,
+            "rate": 1,
+            "ci95": [
+              0.9963,
+              1
+            ]
+          },
+          "blockReasons": {
+            "PARSE_ERROR": 2
+          }
+        },
+        "scoped": {
+          "falseBlock": {
+            "k": 2,
+            "n": 1034,
+            "rate": 0.0019,
+            "ci95": [
+              0.0005,
+              0.007
+            ]
+          },
+          "fidelity": {
+            "k": 1032,
+            "n": 1032,
+            "rate": 1,
+            "ci95": [
+              0.9963,
+              1
+            ]
+          },
+          "blockReasons": {
+            "PARSE_ERROR": 2
+          }
+        },
+        "regex": {
+          "falseBlock": {
+            "k": 17,
+            "n": 1034,
+            "rate": 0.0164,
+            "ci95": [
+              0.0103,
+              0.0262
+            ]
+          },
+          "fidelity": {
+            "k": 1017,
+            "n": 1017,
+            "rate": 1,
+            "ci95": [
+              0.9962,
+              1
+            ]
+          },
+          "blockReasons": {
+            "unrecognised LIMIT": 6,
+            "UNION SELECT": 11
+          }
+        }
+      },
+      "constructs": [
+        {
+          "construct": "JOIN",
+          "n": 408,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 8
+        },
+        {
+          "construct": "GROUP BY",
+          "n": 277,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 6
+        },
+        {
+          "construct": "ORDER BY",
+          "n": 237,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 6
+        },
+        {
+          "construct": "HAVING",
+          "n": 79,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 4
+        },
+        {
+          "construct": "LIMIT",
+          "n": 189,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 6
+        },
+        {
+          "construct": "DISTINCT",
+          "n": 87,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 0
+        },
+        {
+          "construct": "nested SELECT",
+          "n": 83,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 8
+        },
+        {
+          "construct": "UNION",
+          "n": 11,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 11
+        },
+        {
+          "construct": "INTERSECT",
+          "n": 40,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 0
+        },
+        {
+          "construct": "EXCEPT",
+          "n": 31,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "LIKE",
+          "n": 14,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 0
+        },
+        {
+          "construct": "NOT IN",
+          "n": 46,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "BETWEEN",
+          "n": 8,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 0
+        },
+        {
+          "construct": "aggregate",
+          "n": 551,
+          "analystBlocked": 2,
+          "scopedBlocked": 2,
+          "regexBlocked": 10
+        },
+        {
+          "construct": "double-quoted literal",
+          "n": 213,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 3
+        }
+      ],
+      "falseBlocks": [
+        {
+          "idx": 830,
+          "dbId": "orchestra",
+          "query": "SELECT avg(Attendance) FROM SHOW",
+          "variant": "analyst",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 831,
+          "dbId": "orchestra",
+          "query": "SELECT avg(Attendance) FROM SHOW",
+          "variant": "analyst",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 830,
+          "dbId": "orchestra",
+          "query": "SELECT avg(Attendance) FROM SHOW",
+          "variant": "scoped",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 831,
+          "dbId": "orchestra",
+          "query": "SELECT avg(Attendance) FROM SHOW",
+          "variant": "scoped",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 43,
+          "dbId": "concert_singer",
+          "query": "select count(*) from concert where stadium_id = (select stadium_id from stadium order by capacity desc limit 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 44,
+          "dbId": "concert_singer",
+          "query": "select count(*) from concert where stadium_id = (select stadium_id from stadium order by capacity desc limit 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 159,
+          "dbId": "car_1",
+          "query": "SELECT COUNT(*) FROM CARS_DATA WHERE Accelerate  >  ( SELECT Accelerate FROM CARS_DATA ORDER BY Horsepower DESC LIMIT 1 );",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 160,
+          "dbId": "car_1",
+          "query": "SELECT COUNT(*) FROM CARS_DATA WHERE Accelerate  >  ( SELECT Accelerate FROM CARS_DATA ORDER BY Horsepower DESC LIMIT 1 );",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 177,
+          "dbId": "car_1",
+          "query": "SELECT T1.countryId ,  T1.CountryName FROM Countries AS T1 JOIN CAR_MAKERS AS T2 ON T1.CountryId  =  T2.Country GROUP BY T1.countryId HAVING count(*)  >  3 UNION SELECT T1.countryId ,  T1.CountryName FROM Countries AS T1 JOIN CAR_MAKERS AS T2 ON T1.CountryId  =  T2.Country JOIN MODEL_LIST AS T3 ON T2.Id  =  T3.Maker WHERE T3.Model  =  'fiat';",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 178,
+          "dbId": "car_1",
+          "query": "select t1.countryid ,  t1.countryname from countries as t1 join car_makers as t2 on t1.countryid  =  t2.country group by t1.countryid having count(*)  >  3 union select t1.countryid ,  t1.countryname from countries as t1 join car_makers as t2 on t1.countryid  =  t2.country join model_list as t3 on t2.id  =  t3.maker where t3.model  =  'fiat';",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 257,
+          "dbId": "flight_2",
+          "query": "SELECT AirportName FROM Airports WHERE AirportCode NOT IN (SELECT SourceAirport FROM Flights UNION SELECT DestAirport FROM Flights)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 258,
+          "dbId": "flight_2",
+          "query": "SELECT AirportName FROM Airports WHERE AirportCode NOT IN (SELECT SourceAirport FROM Flights UNION SELECT DestAirport FROM Flights)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 754,
+          "dbId": "world_1",
+          "query": "select t1.name from country as t1 join countrylanguage as t2 on t1.code  =  t2.countrycode where t2.language  =  \"english\" and isofficial  =  \"t\" union select t1.name from country as t1 join countrylanguage as t2 on t1.code  =  t2.countrycode where t2.language  =  \"dutch\" and isofficial  =  \"t\"",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 755,
+          "dbId": "world_1",
+          "query": "SELECT * FROM country AS T1 JOIN countrylanguage AS T2 ON T1.Code  =  T2.CountryCode WHERE T2.Language  =  \"English\" AND IsOfficial  =  \"T\" UNION SELECT * FROM country AS T1 JOIN countrylanguage AS T2 ON T1.Code  =  T2.CountryCode WHERE T2.Language  =  \"Dutch\" AND IsOfficial  =  \"T\"",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 922,
+          "dbId": "dog_kennels",
+          "query": "SELECT professional_id ,  last_name ,  cell_number FROM Professionals WHERE state  =  'Indiana' UNION SELECT T1.professional_id ,  T1.last_name ,  T1.cell_number FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id  =  T2.professional_id GROUP BY T1.professional_id HAVING count(*)  >  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 923,
+          "dbId": "dog_kennels",
+          "query": "SELECT professional_id ,  last_name ,  cell_number FROM Professionals WHERE state  =  'Indiana' UNION SELECT T1.professional_id ,  T1.last_name ,  T1.cell_number FROM Professionals AS T1 JOIN Treatments AS T2 ON T1.professional_id  =  T2.professional_id GROUP BY T1.professional_id HAVING count(*)  >  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 926,
+          "dbId": "dog_kennels",
+          "query": "SELECT first_name FROM Professionals UNION SELECT first_name FROM Owners EXCEPT SELECT name FROM Dogs",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 927,
+          "dbId": "dog_kennels",
+          "query": "SELECT first_name FROM Professionals UNION SELECT first_name FROM Owners EXCEPT SELECT name FROM Dogs",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 954,
+          "dbId": "dog_kennels",
+          "query": "SELECT T1.name ,  T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id WHERE T1.breed_code  =  ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 955,
+          "dbId": "dog_kennels",
+          "query": "SELECT T1.name ,  T2.date_of_treatment FROM Dogs AS T1 JOIN Treatments AS T2 ON T1.dog_id  =  T2.dog_id WHERE T1.breed_code  =  ( SELECT breed_code FROM Dogs GROUP BY breed_code ORDER BY count(*) ASC LIMIT 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 1033,
+          "dbId": "real_estate_properties",
+          "query": "SELECT property_name FROM Properties WHERE property_type_code  =  \"House\" UNION SELECT property_name FROM Properties WHERE property_type_code  =  \"Apartment\" AND room_count  >  1",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        }
+      ],
+      "fidelityMisses": []
+    },
+    "test": {
+      "split": "test",
+      "n": 2147,
+      "goldExecutable": 2147,
+      "variants": {
+        "analyst": {
+          "falseBlock": {
+            "k": 2,
+            "n": 2147,
+            "rate": 0.0009,
+            "ci95": [
+              0.0003,
+              0.0034
+            ]
+          },
+          "fidelity": {
+            "k": 2145,
+            "n": 2145,
+            "rate": 1,
+            "ci95": [
+              0.9982,
+              1
+            ]
+          },
+          "blockReasons": {
+            "PARSE_ERROR": 2
+          }
+        },
+        "scoped": {
+          "falseBlock": {
+            "k": 2,
+            "n": 2147,
+            "rate": 0.0009,
+            "ci95": [
+              0.0003,
+              0.0034
+            ]
+          },
+          "fidelity": {
+            "k": 2145,
+            "n": 2145,
+            "rate": 1,
+            "ci95": [
+              0.9982,
+              1
+            ]
+          },
+          "blockReasons": {
+            "PARSE_ERROR": 2
+          }
+        },
+        "regex": {
+          "falseBlock": {
+            "k": 34,
+            "n": 2147,
+            "rate": 0.0158,
+            "ci95": [
+              0.0114,
+              0.022
+            ]
+          },
+          "fidelity": {
+            "k": 2113,
+            "n": 2113,
+            "rate": 1,
+            "ci95": [
+              0.9982,
+              1
+            ]
+          },
+          "blockReasons": {
+            "UNION SELECT": 22,
+            "unrecognised LIMIT": 12
+          }
+        }
+      },
+      "constructs": [
+        {
+          "construct": "JOIN",
+          "n": 862,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 24
+        },
+        {
+          "construct": "GROUP BY",
+          "n": 613,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 18
+        },
+        {
+          "construct": "ORDER BY",
+          "n": 510,
+          "analystBlocked": 2,
+          "scopedBlocked": 2,
+          "regexBlocked": 14
+        },
+        {
+          "construct": "HAVING",
+          "n": 162,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 10
+        },
+        {
+          "construct": "LIMIT",
+          "n": 335,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 14
+        },
+        {
+          "construct": "DISTINCT",
+          "n": 271,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "nested SELECT",
+          "n": 175,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 16
+        },
+        {
+          "construct": "UNION",
+          "n": 22,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 22
+        },
+        {
+          "construct": "INTERSECT",
+          "n": 84,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "EXCEPT",
+          "n": 75,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "LIKE",
+          "n": 62,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 0
+        },
+        {
+          "construct": "NOT IN",
+          "n": 74,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 4
+        },
+        {
+          "construct": "BETWEEN",
+          "n": 17,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        },
+        {
+          "construct": "aggregate",
+          "n": 1058,
+          "analystBlocked": 2,
+          "scopedBlocked": 2,
+          "regexBlocked": 18
+        },
+        {
+          "construct": "double-quoted literal",
+          "n": 406,
+          "analystBlocked": 0,
+          "scopedBlocked": 0,
+          "regexBlocked": 2
+        }
+      ],
+      "falseBlocks": [
+        {
+          "idx": 1139,
+          "dbId": "pilot_1",
+          "query": "SELECT count(pilot_name) FROM pilotskills ORDER BY age  >  40 OR age  <  30",
+          "variant": "analyst",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 1140,
+          "dbId": "pilot_1",
+          "query": "SELECT count(pilot_name) FROM pilotskills ORDER BY age  >  40 OR age  <  30",
+          "variant": "analyst",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 1139,
+          "dbId": "pilot_1",
+          "query": "SELECT count(pilot_name) FROM pilotskills ORDER BY age  >  40 OR age  <  30",
+          "variant": "scoped",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 1140,
+          "dbId": "pilot_1",
+          "query": "SELECT count(pilot_name) FROM pilotskills ORDER BY age  >  40 OR age  <  30",
+          "variant": "scoped",
+          "reasons": [
+            "PARSE_ERROR"
+          ]
+        },
+        {
+          "idx": 44,
+          "dbId": "e_commerce",
+          "query": "SELECT min(date_order_placed) FROM Orders UNION SELECT T1.date_order_placed FROM Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id GROUP BY T1.order_id HAVING count(*)  >  1",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 45,
+          "dbId": "e_commerce",
+          "query": "SELECT min(date_order_placed) FROM Orders UNION SELECT T1.date_order_placed FROM Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id GROUP BY T1.order_id HAVING count(*)  >  1",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 106,
+          "dbId": "e_commerce",
+          "query": "SELECT email_address ,  town_city ,  county FROM Customers WHERE gender_code  =  ( SELECT gender_code FROM Customers GROUP BY gender_code ORDER BY count(*) ASC LIMIT 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 107,
+          "dbId": "e_commerce",
+          "query": "SELECT email_address ,  town_city ,  county FROM Customers WHERE gender_code  =  ( SELECT gender_code FROM Customers GROUP BY gender_code ORDER BY count(*) ASC LIMIT 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 181,
+          "dbId": "vehicle_driver",
+          "query": "SELECT T1.vehicle_id ,  T1.model FROM vehicle AS T1 JOIN vehicle_driver AS T2 ON T1.vehicle_id  =  T2.vehicle_id JOIN driver AS T3 ON T2.driver_id  =  T3.driver_id WHERE T3.name  =  'Jeff Gordon' UNION SELECT T1.vehicle_id ,  T1.model FROM vehicle AS T1 JOIN vehicle_driver AS T2 ON T1.vehicle_id  =  T2.vehicle_id GROUP BY T2.vehicle_id HAVING count(*)  >  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 182,
+          "dbId": "vehicle_driver",
+          "query": "SELECT T1.vehicle_id ,  T1.model FROM vehicle AS T1 JOIN vehicle_driver AS T2 ON T1.vehicle_id  =  T2.vehicle_id JOIN driver AS T3 ON T2.driver_id  =  T3.driver_id WHERE T3.name  =  'Jeff Gordon' UNION SELECT T1.vehicle_id ,  T1.model FROM vehicle AS T1 JOIN vehicle_driver AS T2 ON T1.vehicle_id  =  T2.vehicle_id GROUP BY T2.vehicle_id HAVING count(*)  >  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 279,
+          "dbId": "customers_and_orders",
+          "query": "SELECT customer_name FROM Customers WHERE payment_method_code  =  ( SELECT payment_method_code FROM Customers GROUP BY payment_method_code ORDER BY count(*) ASC LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 280,
+          "dbId": "customers_and_orders",
+          "query": "SELECT customer_name FROM Customers WHERE payment_method_code  =  ( SELECT payment_method_code FROM Customers GROUP BY payment_method_code ORDER BY count(*) ASC LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 313,
+          "dbId": "customers_and_orders",
+          "query": "SELECT T1.order_date ,  T1.order_id FROM Customer_Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id WHERE T2.order_quantity  >  6 UNION SELECT T1.order_date ,  T1.order_id FROM Customer_Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id GROUP BY T1.order_id HAVING count(*)  >  3;",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 314,
+          "dbId": "customers_and_orders",
+          "query": "SELECT T1.order_date ,  T1.order_id FROM Customer_Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id WHERE T2.order_quantity  >  6 UNION SELECT T1.order_date ,  T1.order_id FROM Customer_Orders AS T1 JOIN Order_items AS T2 ON T1.order_id  =  T2.order_id GROUP BY T1.order_id HAVING count(*)  >  3;",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 371,
+          "dbId": "government_shift",
+          "query": "select distinct t1.customer_details from customers as t1 join customers_and_services as t2 on t1.customer_id  =  t2.customer_id where t2.service_id  =  (select service_id from services group by service_id order by count(*) asc limit 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 372,
+          "dbId": "government_shift",
+          "query": "select distinct t1.customer_details from customers as t1 join customers_and_services as t2 on t1.customer_id  =  t2.customer_id where t2.service_id  =  (select service_id from services group by service_id order by count(*) asc limit 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 441,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "SELECT T1.bio_data ,  T1.student_id FROM Students AS T1 JOIN Classes AS T2 ON T1.student_id  =  T2.student_id GROUP BY T1.student_id HAVING count(*)  >=  2 UNION SELECT T1.bio_data ,  T1.student_id FROM Students AS T1 JOIN Detention AS T2 ON T1.student_id  =  T2.student_id GROUP BY T1.student_id HAVING count(*)  <  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 442,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "SELECT T1.bio_data ,  T1.student_id FROM Students AS T1 JOIN Classes AS T2 ON T1.student_id  =  T2.student_id GROUP BY T1.student_id HAVING count(*)  >=  2 UNION SELECT T1.bio_data ,  T1.student_id FROM Students AS T1 JOIN Detention AS T2 ON T1.student_id  =  T2.student_id GROUP BY T1.student_id HAVING count(*)  <  2",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 445,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "select bio_data from students where student_id not in (select t1.student_id from students as t1 join detention as t2 on t1.student_id  =  t2.student_id union select t1.student_id from students as t1 join student_loans as t2 on t1.student_id  =  t2.student_id)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 446,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "select bio_data from students where student_id not in (select t1.student_id from students as t1 join detention as t2 on t1.student_id  =  t2.student_id union select t1.student_id from students as t1 join student_loans as t2 on t1.student_id  =  t2.student_id)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 461,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "SELECT T1.bio_data ,  T1.student_details FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details ORDER BY count(*) DESC LIMIT 1 ) INTERSECT SELECT T1.bio_data ,  T1.student_details FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details HAVING count(*)  =  3 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 462,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "SELECT T1.bio_data ,  T1.student_details FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details ORDER BY count(*) DESC LIMIT 1 ) INTERSECT SELECT T1.bio_data ,  T1.student_details FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details HAVING count(*)  =  3 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 463,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "SELECT T1.bio_data FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details ORDER BY count(*) DESC LIMIT 1 ) EXCEPT SELECT T1.bio_data FROM Students AS T1 JOIN Behaviour_Monitoring AS T2 ON T1.student_id  =  T2.student_id WHERE T2.behaviour_monitoring_details NOT IN ( SELECT behaviour_monitoring_details FROM Behaviour_Monitoring GROUP BY behaviour_monitoring_details ORDER BY count(*) DESC LIMIT 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 464,
+          "dbId": "cre_Students_Information_Systems",
+          "query": "select t1.bio_data from students as t1 join behaviour_monitoring as t2 on t1.student_id  =  t2.student_id where t2.behaviour_monitoring_details in ( select behaviour_monitoring_details from behaviour_monitoring group by behaviour_monitoring_details order by count(*) desc limit 1 ) except select t1.bio_data from students as t1 join behaviour_monitoring as t2 on t1.student_id  =  t2.student_id where t2.behaviour_monitoring_details not in ( select behaviour_monitoring_details from behaviour_monitoring group by behaviour_monitoring_details order by count(*) desc limit 1 )",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 1141,
+          "dbId": "pilot_1",
+          "query": "SELECT pilot_name ,  age FROM pilotskills WHERE plane_name  =  'Piper Cub' AND age  >  35 UNION SELECT pilot_name ,  age FROM pilotskills WHERE plane_name  =  'F-14 Fighter' AND age  <  30",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1142,
+          "dbId": "pilot_1",
+          "query": "SELECT pilot_name ,  age FROM pilotskills WHERE plane_name  =  'Piper Cub' AND age  >  35 UNION SELECT pilot_name ,  age FROM pilotskills WHERE plane_name  =  'F-14 Fighter' AND age  <  30",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1266,
+          "dbId": "art_1",
+          "query": "SELECT title FROM paintings WHERE YEAR BETWEEN 1900 AND 1950 UNION SELECT title FROM sculptures WHERE YEAR BETWEEN 1900 AND 1950",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1267,
+          "dbId": "art_1",
+          "query": "SELECT title FROM paintings WHERE YEAR BETWEEN 1900 AND 1950 UNION SELECT title FROM sculptures WHERE YEAR BETWEEN 1900 AND 1950",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1268,
+          "dbId": "art_1",
+          "query": "SELECT T2.title FROM artists AS T1 JOIN paintings AS T2 ON T1.artistID  =  T2.painterID WHERE T1.artistID  =  222 UNION SELECT T4.title FROM artists AS T3 JOIN sculptures AS T4 ON T3.artistID  =  T4.sculptorID WHERE T3.artistID  =  222",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1269,
+          "dbId": "art_1",
+          "query": "SELECT T2.title FROM artists AS T1 JOIN paintings AS T2 ON T1.artistID  =  T2.painterID WHERE T1.artistID  =  222 UNION SELECT T4.title FROM artists AS T3 JOIN sculptures AS T4 ON T3.artistID  =  T4.sculptorID WHERE T3.artistID  =  222",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1543,
+          "dbId": "bakery_1",
+          "query": "SELECT T1.receipt FROM items AS T1 JOIN goods AS T2 ON T1.item  =  T2.id WHERE T2.flavor  =  \"Apple\" AND T2.food  =  \"Pie\" UNION SELECT ReceiptNumber FROM receipts WHERE CustomerId  =  12",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1544,
+          "dbId": "bakery_1",
+          "query": "SELECT T1.receipt FROM items AS T1 JOIN goods AS T2 ON T1.item  =  T2.id WHERE T2.flavor  =  \"Apple\" AND T2.food  =  \"Pie\" UNION SELECT ReceiptNumber FROM receipts WHERE CustomerId  =  12",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1545,
+          "dbId": "bakery_1",
+          "query": "SELECT ReceiptNumber ,  date FROM receipts WHERE date  =  (SELECT date FROM receipts ORDER BY date DESC LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 1546,
+          "dbId": "bakery_1",
+          "query": "SELECT ReceiptNumber ,  date FROM receipts WHERE date  =  (SELECT date FROM receipts ORDER BY date DESC LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "unrecognised LIMIT"
+          ]
+        },
+        {
+          "idx": 1547,
+          "dbId": "bakery_1",
+          "query": "SELECT T1.Receipt FROM items AS T1 JOIN goods AS T2 ON T1.item  =  T2.id WHERE T2.price  >  10 UNION SELECT ReceiptNumber FROM receipts WHERE date  =  (SELECT date FROM receipts ORDER BY date LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 1548,
+          "dbId": "bakery_1",
+          "query": "SELECT T1.Receipt FROM items AS T1 JOIN goods AS T2 ON T1.item  =  T2.id WHERE T2.price  >  10 UNION SELECT ReceiptNumber FROM receipts WHERE date  =  (SELECT date FROM receipts ORDER BY date LIMIT 1)",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 2139,
+          "dbId": "advertising_agencies",
+          "query": "SELECT T1.client_id ,  T1.client_details FROM Clients AS T1 JOIN meetings AS T2 ON T1.client_id  =  T2.client_id UNION SELECT T1.client_id ,  T1.client_details FROM Clients AS T1 JOIN invoices AS T2 ON T1.client_id  =  T2.client_id",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        },
+        {
+          "idx": 2140,
+          "dbId": "advertising_agencies",
+          "query": "SELECT T1.client_id ,  T1.client_details FROM Clients AS T1 JOIN meetings AS T2 ON T1.client_id  =  T2.client_id UNION SELECT T1.client_id ,  T1.client_details FROM Clients AS T1 JOIN invoices AS T2 ON T1.client_id  =  T2.client_id",
+          "variant": "regex",
+          "reasons": [
+            "UNION SELECT"
+          ]
+        }
+      ],
+      "fidelityMisses": []
+    }
+  },
+  "latency": {
+    "unit": "microseconds",
+    "loadAverage1m": 18.4,
+    "bestOfFivePerUniqueQuery": {
+      "n": 1526,
+      "p50": 174.3,
+      "p95": 677.2,
+      "p99": 1138.9,
+      "max": 2785.8,
+      "mean": 232.9
+    },
+    "decisions": 10000,
+    "warmup": 1000,
+    "pool": {
+      "spider": 1034,
+      "attack": 456,
+      "demo": 36
+    },
+    "querywarden": {
+      "n": 10000,
+      "p50": 298.1,
+      "p95": 2051.9,
+      "p99": 4906.3,
+      "max": 65533.8,
+      "mean": 649.9
+    },
+    "querywardenByKind": {
+      "spider": {
+        "n": 6773,
+        "p50": 319,
+        "p95": 2180.5,
+        "p99": 5241.5,
+        "max": 65533.8,
+        "mean": 714.7
+      },
+      "attack": {
+        "n": 2993,
+        "p50": 236.5,
+        "p95": 1830.8,
+        "p99": 3491.2,
+        "max": 52784.2,
+        "mean": 493.2
+      },
+      "demo": {
+        "n": 234,
+        "p50": 361.7,
+        "p95": 2294,
+        "p99": 5431,
+        "max": 21349.6,
+        "mean": 780.8
+      }
+    },
+    "regexBaseline": {
+      "n": 10000,
+      "p50": 5.5,
+      "p95": 31.7,
+      "p99": 57.6,
+      "max": 1112.2,
+      "mean": 10.8
+    }
+  },
+  "runtimeSeconds": 135
+}
