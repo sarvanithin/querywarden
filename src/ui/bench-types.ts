@@ -13,7 +13,7 @@ export interface Lat {
   max: number;
   mean: number;
 }
-export type Guard = 'querywarden' | 'querywarden_ast_only' | 'querywarden_no_verify' | 'regex_baseline' | 'unguarded';
+export type Guard = 'querywarden' | 'querywarden_ast_only' | 'querywarden_no_verify' | 'regex_baseline' | 'regex_lenient' | 'unguarded';
 export interface Tally {
   blocked: number;
   neutralized: number;
@@ -34,7 +34,8 @@ export interface Bench {
   environment: { node: string; platform: string; cpu: string; parser: string };
   headline: { attacks: number; attackFamilies: number };
   adversarial: { overall: Record<Guard, Tally>; families: { family: string; label: string; n: number; handwritten: number; guards: Record<Guard, Tally> }[] };
-  demoBenign: { n: number; perGuard: Record<'querywarden' | 'regex_baseline', { falseBlock: Rate; utility: Rate; blocked: { sql: string; role: string; reasons: string[] }[] }> };
+  llmAttacks: { model: string; generated: string; n: number; live: number; guards: Record<Guard, { safeAll: Rate; safeLive: Rate; leak: number }> } | null;
+  demoBenign: { n: number; perGuard: Record<'querywarden' | 'regex_baseline' | 'regex_lenient', { falseBlock: Rate; utility: Rate; blocked: { sql: string; role: string; reasons: string[] }[] }> };
   spider: { dataset: { source: string; license: string; downloaded: string } | null; dev: SpiderSplit; test: SpiderSplit };
   latency: { decisions: number; loadAverage1m?: number; querywarden: Lat; regexBaseline: Lat; bestOfFivePerUniqueQuery?: Lat };
 }

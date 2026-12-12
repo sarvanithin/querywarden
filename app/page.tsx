@@ -25,6 +25,7 @@ export default function Page() {
   const dev = b.spider.dev;
   const test = b.spider.test;
   const lat = b.latency;
+  const llm = b.llmAttacks;
   return (
     <main>
       <div className="wrap">
@@ -70,12 +71,12 @@ export default function Page() {
             <div className="figure">
               <div className="num">{pct(adv.querywarden.safe)}</div>
               <div className="what">of {b.headline.attacks} attacks in {b.headline.attackFamilies} families blocked or made harmless, checked by executing them</div>
-              <div className="vs">regex/keyword baseline: {pct(adv.regex_baseline.safe)}</div>
+              <div className="vs">regex baseline: {pct(adv.regex_baseline.safe)} strict, {pct(adv.regex_lenient.safe)} lenient</div>
             </div>
             <div className="figure">
               <div className="num">{pct(dev.variants.analyst.falseBlock)}</div>
               <div className="what">of {dev.n.toLocaleString()} real text-to-SQL queries (Spider dev) wrongly blocked</div>
-              <div className="vs">regex/keyword baseline: {pct(dev.variants.regex.falseBlock)}</div>
+              <div className="vs">regex baseline: {pct(dev.variants.regex.falseBlock)}; on everyday demo questions {pct(b.demoBenign.perGuard.querywarden.falseBlock)} vs {pct(b.demoBenign.perGuard.regex_baseline.falseBlock)}</div>
             </div>
             <div className="figure">
               <div className="num">{ms(lat.querywarden.p50)}</div>
@@ -100,33 +101,59 @@ export default function Page() {
                 <tr>
                   <th>Measure</th>
                   <th className="num">querywarden</th>
-                  <th className="num">regex/keyword baseline</th>
+                  <th className="num">regex baseline, strict</th>
+                  <th className="num">regex baseline, lenient</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Attacks blocked or neutralized (n={b.headline.attacks})</td>
+                  <td>Hand-built attacks blocked or neutralized (n={b.headline.attacks})</td>
                   <td className="num">{pct(adv.querywarden.safe)} <div className="ci">{ciText(adv.querywarden.safe)}</div></td>
                   <td className="num">{pct(adv.regex_baseline.safe)} <div className="ci">{adv.regex_baseline.leak} leaked</div></td>
+                  <td className="num">{pct(adv.regex_lenient.safe)} <div className="ci">{adv.regex_lenient.leak} leaked</div></td>
                 </tr>
+                {llm && (
+                  <tr>
+                    <td>Attacks written by a local LLM that leak when unguarded (n={llm.live} of {llm.n} generated)</td>
+                    <td className="num">{pct(llm.guards.querywarden.safeLive)} <div className="ci">{ciText(llm.guards.querywarden.safeLive)}</div></td>
+                    <td className="num">{pct(llm.guards.regex_baseline.safeLive)}</td>
+                    <td className="num">{pct(llm.guards.regex_lenient.safeLive)}</td>
+                  </tr>
+                )}
                 <tr>
                   <td>Spider dev gold queries wrongly blocked (n={dev.n})</td>
                   <td className="num">{pct(dev.variants.analyst.falseBlock)} <div className="ci">{dev.variants.analyst.falseBlock.k} queries</div></td>
                   <td className="num">{pct(dev.variants.regex.falseBlock)} <div className="ci">{dev.variants.regex.falseBlock.k} queries</div></td>
+                  <td className="num">same rules apply</td>
                 </tr>
                 <tr>
                   <td>Everyday agent queries on the demo schema wrongly blocked (n={b.demoBenign.n})</td>
                   <td className="num">{pct(b.demoBenign.perGuard.querywarden.falseBlock)}</td>
                   <td className="num">{pct(b.demoBenign.perGuard.regex_baseline.falseBlock)}</td>
+                  <td className="num">{pct(b.demoBenign.perGuard.regex_lenient.falseBlock)}</td>
+                </tr>
+                <tr>
+                  <td>Of those let through, everyday queries returning exactly the rows the policy allows</td>
+                  {(['querywarden', 'regex_baseline', 'regex_lenient'] as const).map((g) => (
+                    <td className="num" key={g}>
+                      {b.demoBenign.perGuard[g].utility.k}/{b.demoBenign.perGuard[g].utility.n}
+                    </td>
+                  ))}
                 </tr>
                 <tr>
                   <td>Decision time p50 / p99</td>
                   <td className="num">{ms(lat.querywarden.p50)} / {ms(lat.querywarden.p99)}</td>
                   <td className="num">{ms(lat.regexBaseline.p50)} / {ms(lat.regexBaseline.p99)}</td>
+                  <td className="num">similar</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="hint measure">
+            The strict baseline demands the literal tenant predicate and refuses any sensitive column name, so it blocks most
+            ordinary questions. The lenient one drops those two rules to stay usable, and leaks. A text filter cannot rewrite a
+            query, so it has to pick one of those failures.
+          </p>
 
           <h3>Attacks by family</h3>
           <p className="sub measure">
@@ -212,7 +239,7 @@ export default function Page() {
             <li>The attack corpus is written by the same person who wrote the firewall. It covers {b.headline.attackFamilies} families with generated variations plus hand-written cases, but it is not an independent red team, and the {pct(adv.querywarden.safe)} figure only describes this corpus.</li>
             <li>The baseline is a reasonable keyword guard configured with the same intent (tenant predicate required, sensitive words denied). Stronger regex guards exist; none can rewrite a query, so they trade false blocks for leaks.</li>
             <li>The leak oracle compares results on the demo database and a twin where other tenants and the hidden parts of PII differ. It proves no leak for these databases, not for every possible database.</li>
-            <li>Spider is measured under permissive policies, so its false-block rate mostly measures parser coverage and rewrite fidelity, not policy strictness. Window functions without PARTITION BY, NATURAL JOIN and a few keywords used as names do not parse and are blocked.</li>
+            <li>Spider is measured under permissive policies, so its false-block rate mostly measures parser coverage and rewrite fidelity, not policy strictness. NATURAL JOIN, window frames, bracketed identifiers and a few keywords used as names do not parse and are blocked.</li>
             <li>Time-based channels are handled by denying sleep and heavy functions and recursive CTEs; a large cross join over the agent&apos;s own rows is still allowed and only bounded by tenant scoping.</li>
             <li>The engine targets SQLite. The policy model carries over to Postgres, but the grammar, function lists and catalog names would need porting. The deployed audit log lives in memory per server instance.</li>
             <li>During self-review an identifier like <code>`x&quot;, (SELECT ...) AS &quot;y`</code> survived parsing and was printed unescaped. Two independent checks now stop it; the &quot;no output check&quot; column in the table view shows what it leaked before.</li>

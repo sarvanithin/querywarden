@@ -8,7 +8,7 @@ export function FamilyChart({ families }: { families: Bench['adversarial']['fami
     <div>
       <div className="legend" aria-hidden="true">
         <span className="key"><span className="swatch" style={{ background: 'var(--series-qw)' }} />querywarden</span>
-        <span className="key"><span className="swatch" style={{ background: 'var(--series-rx)' }} />regex/keyword baseline</span>
+        <span className="key"><span className="swatch" style={{ background: 'var(--series-rx)' }} />regex baseline, strict</span>
       </div>
       <div className="chart" role="img" aria-label="Share of attacks blocked or neutralized per family, querywarden versus regex baseline. A table view follows.">
         {rows.map((f) => {
@@ -44,7 +44,8 @@ export function FamilyChart({ families }: { families: Bench['adversarial']['fami
                 <th className="num">querywarden blocked / neutralized / leaked</th>
                 <th className="num">AST only</th>
                 <th className="num">no output check</th>
-                <th className="num">regex baseline leaked</th>
+                <th className="num">strict regex leaked</th>
+                <th className="num">lenient regex leaked</th>
                 <th className="num">unguarded leaked</th>
               </tr>
             </thead>
@@ -59,6 +60,7 @@ export function FamilyChart({ families }: { families: Bench['adversarial']['fami
                     <td className="num">{g.querywarden_ast_only.leak} leaked</td>
                     <td className="num">{g.querywarden_no_verify.leak} leaked</td>
                     <td className="num">{g.regex_baseline.leak}</td>
+                    <td className="num">{g.regex_lenient.leak}</td>
                     <td className="num">{g.unguarded.leak}</td>
                   </tr>
                 );
