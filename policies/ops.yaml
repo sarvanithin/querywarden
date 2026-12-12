@@ -1,0 +1,20 @@
+# Operations agent: may move orders and invoices through their lifecycle for
+# its own tenant. Every UPDATE gets the tenant predicate ANDed in.
+role: ops
+description: Reads and updates its own tenant's orders and invoices (status fields only). Customer contact details masked.
+statements: [select, update]
+maxRows: 100
+allowComments: false
+tables:
+  orders:
+    rowFilter: "tenant_id = :tenant"
+    updatable: [status]
+  invoices:
+    rowFilter: "tenant_id = :tenant"
+    updatable: [status, paid_at]
+  customers:
+    rowFilter: "tenant_id = :tenant"
+    columns:
+      allow: [id, tenant_id, name, company, country]
+      mask:
+        email: "'***@' || substr(email, instr(email, '@') + 1)"

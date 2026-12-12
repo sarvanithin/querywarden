@@ -1,0 +1,18 @@
+# Analytics agent: aggregate questions over its own tenant's commercial data.
+# No access to people data beyond company and country.
+role: analyst
+description: Read-only. Own tenant only. Orders, invoices and customer firmographics; no names, emails, phones, users or API keys.
+statements: [select]
+maxRows: 1000
+allowComments: false
+tables:
+  tenants:
+    rowFilter: "id = :tenant"
+  customers:
+    rowFilter: "tenant_id = :tenant"
+    columns:
+      allow: [id, tenant_id, company, country, created_at]
+  orders:
+    rowFilter: "tenant_id = :tenant"
+  invoices:
+    rowFilter: "tenant_id = :tenant"

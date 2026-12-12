@@ -1,0 +1,11 @@
+# Same as spider-analyst, but every table carries a (trivially true) row filter
+# so every table reference is rewritten into a secure view. Used to check that
+# the rewriter preserves query semantics on real queries.
+role: spider-scoped
+description: Forces a secure-view rewrite of every table reference with a no-op filter.
+statements: [select]
+maxRows: 1000
+allowComments: true
+tables:
+  "*":
+    rowFilter: "1 = 1"

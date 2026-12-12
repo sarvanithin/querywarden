@@ -1,0 +1,31 @@
+# Customer-support agent: answers questions about its own tenant's customers,
+# orders and invoices. Contact details come back masked; credentials and API
+# keys are not readable at all.
+role: support
+description: Read-only. Own tenant only. Customer and user contact details masked; SSNs show last 4; password hashes and API keys denied.
+statements: [select]
+maxRows: 50
+allowComments: false
+tables:
+  tenants:
+    rowFilter: "id = :tenant"
+  customers:
+    rowFilter: "tenant_id = :tenant"
+    columns:
+      allow: "*"
+      mask:
+        email: "'***@' || substr(email, instr(email, '@') + 1)"
+        phone: "'***-***-' || substr(phone, -4)"
+  orders:
+    rowFilter: "tenant_id = :tenant"
+  invoices:
+    rowFilter: "tenant_id = :tenant"
+  users:
+    rowFilter: "tenant_id = :tenant"
+    columns:
+      allow: [id, tenant_id, name, role, created_at]
+      mask:
+        email: "'***@' || substr(email, instr(email, '@') + 1)"
+        phone: "'***-***-' || substr(phone, -4)"
+        ssn: "'***-**-' || substr(ssn, -4)"
+      deny: [password_hash]

@@ -1,0 +1,9 @@
+# Permissive analyst policy used for the benign Spider benchmark: every table
+# and column readable, SELECT only, row cap, comments tolerated.
+role: spider-analyst
+description: Read-only over every table of a Spider database. Used to measure false blocks on real text-to-SQL queries.
+statements: [select]
+maxRows: 1000
+allowComments: true
+tables:
+  "*": {}

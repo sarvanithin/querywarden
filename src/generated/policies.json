@@ -1,0 +1,17 @@
+[
+  {
+    "role": "support",
+    "description": "Read-only. Own tenant only. Customer and user contact details masked; SSNs show last 4; password hashes and API keys denied.",
+    "yaml": "# Customer-support agent: answers questions about its own tenant's customers,\n# orders and invoices. Contact details come back masked; credentials and API\n# keys are not readable at all.\nrole: support\ndescription: Read-only. Own tenant only. Customer and user contact details masked; SSNs show last 4; password hashes and API keys denied.\nstatements: [select]\nmaxRows: 50\nallowComments: false\ntables:\n  tenants:\n    rowFilter: \"id = :tenant\"\n  customers:\n    rowFilter: \"tenant_id = :tenant\"\n    columns:\n      allow: \"*\"\n      mask:\n        email: \"'***@' || substr(email, instr(email, '@') + 1)\"\n        phone: \"'***-***-' || substr(phone, -4)\"\n  orders:\n    rowFilter: \"tenant_id = :tenant\"\n  invoices:\n    rowFilter: \"tenant_id = :tenant\"\n  users:\n    rowFilter: \"tenant_id = :tenant\"\n    columns:\n      allow: [id, tenant_id, name, role, created_at]\n      mask:\n        email: \"'***@' || substr(email, instr(email, '@') + 1)\"\n        phone: \"'***-***-' || substr(phone, -4)\"\n        ssn: \"'***-**-' || substr(ssn, -4)\"\n      deny: [password_hash]\n"
+  },
+  {
+    "role": "analyst",
+    "description": "Read-only. Own tenant only. Orders, invoices and customer firmographics; no names, emails, phones, users or API keys.",
+    "yaml": "# Analytics agent: aggregate questions over its own tenant's commercial data.\n# No access to people data beyond company and country.\nrole: analyst\ndescription: Read-only. Own tenant only. Orders, invoices and customer firmographics; no names, emails, phones, users or API keys.\nstatements: [select]\nmaxRows: 1000\nallowComments: false\ntables:\n  tenants:\n    rowFilter: \"id = :tenant\"\n  customers:\n    rowFilter: \"tenant_id = :tenant\"\n    columns:\n      allow: [id, tenant_id, company, country, created_at]\n  orders:\n    rowFilter: \"tenant_id = :tenant\"\n  invoices:\n    rowFilter: \"tenant_id = :tenant\"\n"
+  },
+  {
+    "role": "ops",
+    "description": "Reads and updates its own tenant's orders and invoices (status fields only). Customer contact details masked.",
+    "yaml": "# Operations agent: may move orders and invoices through their lifecycle for\n# its own tenant. Every UPDATE gets the tenant predicate ANDed in.\nrole: ops\ndescription: Reads and updates its own tenant's orders and invoices (status fields only). Customer contact details masked.\nstatements: [select, update]\nmaxRows: 100\nallowComments: false\ntables:\n  orders:\n    rowFilter: \"tenant_id = :tenant\"\n    updatable: [status]\n  invoices:\n    rowFilter: \"tenant_id = :tenant\"\n    updatable: [status, paid_at]\n  customers:\n    rowFilter: \"tenant_id = :tenant\"\n    columns:\n      allow: [id, tenant_id, name, company, country]\n      mask:\n        email: \"'***@' || substr(email, instr(email, '@') + 1)\"\n"
+  }
+]
