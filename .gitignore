@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/raw/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env*
+public/sql-wasm*.wasm
+public/bench.json
+.DS_Store
+coverage/
