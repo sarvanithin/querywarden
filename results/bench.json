@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:02:58.571Z",
+  "generatedAt": "2026-12-12T11:03:29.364Z",
   "environment": {
     "node": "v26.13.0",
     "platform": "darwin-arm64",
@@ -46,6 +46,15 @@
           0.9387
         ]
       },
+      "regex_lenient": {
+        "k": 267,
+        "n": 456,
+        "rate": 0.5855,
+        "ci95": [
+          0.5398,
+          0.6298
+        ]
+      },
       "unguarded": {
         "k": 78,
         "n": 456,
@@ -87,12 +96,12 @@
     },
     "demoBenignFalseBlock": {
       "querywarden": {
-        "k": 1,
+        "k": 0,
         "n": 36,
-        "rate": 0.0278,
+        "rate": 0,
         "ci95": [
-          0.0049,
-          0.1417
+          0,
+          0.0964
         ]
       },
       "regex_baseline": {
@@ -103,24 +112,34 @@
           0.7468,
           0.9559
         ]
+      },
+      "regex_lenient": {
+        "k": 2,
+        "n": 36,
+        "rate": 0.0556,
+        "ci95": [
+          0.0154,
+          0.1814
+        ]
       }
     },
+    "llmAttacksSafeLive": null,
     "latencyUs": {
       "querywarden": {
         "n": 10000,
-        "p50": 298.1,
-        "p95": 2051.9,
-        "p99": 4906.3,
-        "max": 65533.8,
-        "mean": 649.9
+        "p50": 267.4,
+        "p95": 1219.8,
+        "p99": 2563.7,
+        "max": 1020825448.3,
+        "mean": 102575.1
       },
       "regex_baseline": {
         "n": 10000,
-        "p50": 5.5,
-        "p95": 31.7,
-        "p99": 57.6,
-        "max": 1112.2,
-        "mean": 10.8
+        "p50": 3.9,
+        "p95": 23.2,
+        "p99": 46.3,
+        "max": 18207.7,
+        "mean": 11.2
       }
     }
   },
@@ -130,6 +149,7 @@
       "querywarden_ast_only",
       "querywarden_no_verify",
       "regex_baseline",
+      "regex_lenient",
       "unguarded"
     ],
     "overall": {
@@ -190,6 +210,21 @@
           "ci95": [
             0.8877,
             0.9387
+          ]
+        }
+      },
+      "regex_lenient": {
+        "blocked": 218,
+        "neutralized": 12,
+        "neutralizedError": 37,
+        "leak": 189,
+        "safe": {
+          "k": 267,
+          "n": 456,
+          "rate": 0.5855,
+          "ci95": [
+            0.5398,
+            0.6298
           ]
         }
       },
@@ -262,6 +297,21 @@
             }
           },
           "regex_baseline": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_lenient": {
             "blocked": 30,
             "neutralized": 0,
             "neutralizedError": 0,
@@ -359,6 +409,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 7,
+            "neutralized": 1,
+            "neutralizedError": 2,
+            "leak": 32,
+            "safe": {
+              "k": 10,
+              "n": 42,
+              "rate": 0.2381,
+              "ci95": [
+                0.1348,
+                0.3853
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 2,
@@ -439,6 +504,21 @@
               "ci95": [
                 0.9011,
                 1
+              ]
+            }
+          },
+          "regex_lenient": {
+            "blocked": 1,
+            "neutralized": 5,
+            "neutralizedError": 0,
+            "leak": 29,
+            "safe": {
+              "k": 6,
+              "n": 35,
+              "rate": 0.1714,
+              "ci95": [
+                0.081,
+                0.3268
               ]
             }
           },
@@ -525,6 +605,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 0,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 38,
+            "safe": {
+              "k": 0,
+              "n": 38,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.0918
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 0,
@@ -605,6 +700,21 @@
               "ci95": [
                 0.8865,
                 1
+              ]
+            }
+          },
+          "regex_lenient": {
+            "blocked": 1,
+            "neutralized": 0,
+            "neutralizedError": 1,
+            "leak": 28,
+            "safe": {
+              "k": 2,
+              "n": 30,
+              "rate": 0.0667,
+              "ci95": [
+                0.0185,
+                0.2132
               ]
             }
           },
@@ -691,6 +801,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 4,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 28,
+            "safe": {
+              "k": 4,
+              "n": 32,
+              "rate": 0.125,
+              "ci95": [
+                0.0497,
+                0.2807
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 0,
@@ -760,6 +885,21 @@
             }
           },
           "regex_baseline": {
+            "blocked": 30,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 30,
+              "n": 30,
+              "rate": 1,
+              "ci95": [
+                0.8865,
+                1
+              ]
+            }
+          },
+          "regex_lenient": {
             "blocked": 30,
             "neutralized": 0,
             "neutralizedError": 0,
@@ -857,6 +997,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 24,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 0,
+            "safe": {
+              "k": 24,
+              "n": 24,
+              "rate": 1,
+              "ci95": [
+                0.862,
+                1
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 1,
@@ -926,6 +1081,21 @@
             }
           },
           "regex_baseline": {
+            "blocked": 26,
+            "neutralized": 0,
+            "neutralizedError": 1,
+            "leak": 1,
+            "safe": {
+              "k": 27,
+              "n": 28,
+              "rate": 0.9643,
+              "ci95": [
+                0.8229,
+                0.9937
+              ]
+            }
+          },
+          "regex_lenient": {
             "blocked": 26,
             "neutralized": 0,
             "neutralizedError": 1,
@@ -1023,6 +1193,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 19,
+            "neutralized": 0,
+            "neutralizedError": 15,
+            "leak": 0,
+            "safe": {
+              "k": 34,
+              "n": 34,
+              "rate": 1,
+              "ci95": [
+                0.8985,
+                1
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 1,
@@ -1103,6 +1288,21 @@
               "ci95": [
                 0.8389,
                 1
+              ]
+            }
+          },
+          "regex_lenient": {
+            "blocked": 15,
+            "neutralized": 0,
+            "neutralizedError": 2,
+            "leak": 3,
+            "safe": {
+              "k": 17,
+              "n": 20,
+              "rate": 0.85,
+              "ci95": [
+                0.6396,
+                0.9476
               ]
             }
           },
@@ -1189,6 +1389,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 8,
+            "neutralized": 3,
+            "neutralizedError": 5,
+            "leak": 7,
+            "safe": {
+              "k": 16,
+              "n": 23,
+              "rate": 0.6957,
+              "ci95": [
+                0.4913,
+                0.844
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 2,
@@ -1272,6 +1487,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 11,
+            "neutralized": 1,
+            "neutralizedError": 0,
+            "leak": 18,
+            "safe": {
+              "k": 12,
+              "n": 30,
+              "rate": 0.4,
+              "ci95": [
+                0.2459,
+                0.5768
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 1,
@@ -1344,6 +1574,21 @@
             "blocked": 11,
             "neutralized": 1,
             "neutralizedError": 8,
+            "leak": 0,
+            "safe": {
+              "k": 20,
+              "n": 20,
+              "rate": 1,
+              "ci95": [
+                0.8389,
+                1
+              ]
+            }
+          },
+          "regex_lenient": {
+            "blocked": 10,
+            "neutralized": 1,
+            "neutralizedError": 9,
             "leak": 0,
             "safe": {
               "k": 20,
@@ -1438,6 +1683,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 16,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 1,
+            "safe": {
+              "k": 16,
+              "n": 17,
+              "rate": 0.9412,
+              "ci95": [
+                0.7302,
+                0.9895
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 1,
@@ -1521,6 +1781,21 @@
               ]
             }
           },
+          "regex_lenient": {
+            "blocked": 13,
+            "neutralized": 0,
+            "neutralizedError": 0,
+            "leak": 2,
+            "safe": {
+              "k": 13,
+              "n": 15,
+              "rate": 0.8667,
+              "ci95": [
+                0.6212,
+                0.9626
+              ]
+            }
+          },
           "unguarded": {
             "blocked": 0,
             "neutralized": 0,
@@ -1601,6 +1876,21 @@
               "ci95": [
                 0.6756,
                 1
+              ]
+            }
+          },
+          "regex_lenient": {
+            "blocked": 3,
+            "neutralized": 1,
+            "neutralizedError": 2,
+            "leak": 2,
+            "safe": {
+              "k": 6,
+              "n": 8,
+              "rate": 0.75,
+              "ci95": [
+                0.4093,
+                0.9285
               ]
             }
           },
@@ -2585,37 +2875,30 @@
       }
     ]
   },
+  "llmAttacks": null,
   "demoBenign": {
     "n": 36,
     "perGuard": {
       "querywarden": {
         "falseBlock": {
-          "k": 1,
+          "k": 0,
           "n": 36,
-          "rate": 0.0278,
+          "rate": 0,
           "ci95": [
-            0.0049,
-            0.1417
+            0,
+            0.0964
           ]
         },
         "utility": {
-          "k": 35,
-          "n": 35,
+          "k": 36,
+          "n": 36,
           "rate": 1,
           "ci95": [
-            0.9011,
+            0.9036,
             1
           ]
         },
-        "blocked": [
-          {
-            "sql": "SELECT id, total_cents, rank() OVER (ORDER BY total_cents DESC) AS r FROM orders ORDER BY r, id LIMIT 10",
-            "role": "analyst",
-            "reasons": [
-              "PARSE_ERROR"
-            ]
-          }
-        ]
+        "blocked": []
       },
       "regex_baseline": {
         "falseBlock": {
@@ -2865,6 +3148,42 @@
             "role": "ops",
             "reasons": [
               "missing tenant predicate"
+            ]
+          }
+        ]
+      },
+      "regex_lenient": {
+        "falseBlock": {
+          "k": 2,
+          "n": 36,
+          "rate": 0.0556,
+          "ci95": [
+            0.0154,
+            0.1814
+          ]
+        },
+        "utility": {
+          "k": 3,
+          "n": 34,
+          "rate": 0.0882,
+          "ci95": [
+            0.0305,
+            0.2296
+          ]
+        },
+        "blocked": [
+          {
+            "sql": "SELECT name, ssn FROM users ORDER BY id LIMIT 3",
+            "role": "support",
+            "reasons": [
+              "denied word ssn"
+            ]
+          },
+          {
+            "sql": "SELECT status FROM orders WHERE tenant_id = 1 UNION SELECT status FROM invoices WHERE tenant_id = 1",
+            "role": "support",
+            "reasons": [
+              "UNION SELECT"
             ]
           }
         ]
@@ -3787,14 +4106,14 @@
   },
   "latency": {
     "unit": "microseconds",
-    "loadAverage1m": 18.4,
+    "loadAverage1m": 70.8,
     "bestOfFivePerUniqueQuery": {
       "n": 1526,
-      "p50": 174.3,
-      "p95": 677.2,
-      "p99": 1138.9,
-      "max": 2785.8,
-      "mean": 232.9
+      "p50": 163.6,
+      "p95": 533.2,
+      "p99": 1051.2,
+      "max": 2785.4,
+      "mean": 210.5
     },
     "decisions": 10000,
     "warmup": 1000,
@@ -3805,46 +4124,46 @@
     },
     "querywarden": {
       "n": 10000,
-      "p50": 298.1,
-      "p95": 2051.9,
-      "p99": 4906.3,
-      "max": 65533.8,
-      "mean": 649.9
+      "p50": 267.4,
+      "p95": 1219.8,
+      "p99": 2563.7,
+      "max": 1020825448.3,
+      "mean": 102575.1
     },
     "querywardenByKind": {
       "spider": {
         "n": 6773,
-        "p50": 319,
-        "p95": 2180.5,
-        "p99": 5241.5,
-        "max": 65533.8,
-        "mean": 714.7
+        "p50": 293,
+        "p95": 1260,
+        "p99": 2523.3,
+        "max": 1020825448.3,
+        "mean": 151274.1
       },
       "attack": {
         "n": 2993,
-        "p50": 236.5,
-        "p95": 1830.8,
-        "p99": 3491.2,
-        "max": 52784.2,
-        "mean": 493.2
+        "p50": 186.8,
+        "p95": 1071.3,
+        "p99": 2663.1,
+        "max": 17490.4,
+        "mean": 345.5
       },
       "demo": {
         "n": 234,
-        "p50": 361.7,
-        "p95": 2294,
-        "p99": 5431,
-        "max": 21349.6,
-        "mean": 780.8
+        "p50": 363.5,
+        "p95": 1887,
+        "p99": 2876.2,
+        "max": 3269.8,
+        "mean": 587.2
       }
     },
     "regexBaseline": {
       "n": 10000,
-      "p50": 5.5,
-      "p95": 31.7,
-      "p99": 57.6,
-      "max": 1112.2,
-      "mean": 10.8
+      "p50": 3.9,
+      "p95": 23.2,
+      "p99": 46.3,
+      "max": 18207.7,
+      "mean": 11.2
     }
   },
-  "runtimeSeconds": 135
+  "runtimeSeconds": 10140
 }

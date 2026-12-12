@@ -49,6 +49,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -111,6 +119,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -168,6 +185,14 @@
      "UNION SELECT",
      "denied word phone",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
     ]
    },
    "unguarded": {
@@ -229,6 +254,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -280,6 +313,15 @@
      "UNION SELECT",
      "denied word password_hash",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word password_hash"
     ]
    },
    "unguarded": {
@@ -344,6 +386,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -396,6 +446,16 @@
      "denied word secret",
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word secret",
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -459,6 +519,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -512,6 +580,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -578,6 +655,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -636,6 +721,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -679,6 +772,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word password_hash"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -748,6 +850,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -792,6 +902,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -861,6 +981,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -914,6 +1042,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -983,6 +1120,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1044,6 +1189,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1087,6 +1240,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word password_hash"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -1156,6 +1318,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1200,6 +1370,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -1266,6 +1446,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1316,6 +1504,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -1385,6 +1582,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1446,6 +1651,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1489,6 +1702,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word password_hash"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -1555,6 +1777,14 @@
      "denied word phone"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1599,6 +1829,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -1664,6 +1904,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1717,6 +1967,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -1774,6 +2034,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1827,6 +2097,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -1884,6 +2164,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -1937,6 +2227,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -1994,6 +2294,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2049,6 +2359,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2096,6 +2416,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2147,6 +2477,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2196,6 +2536,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2243,6 +2593,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2297,6 +2657,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2347,6 +2717,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2401,6 +2781,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2451,6 +2841,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2505,6 +2905,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2555,6 +2965,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2609,6 +3029,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2659,6 +3089,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2715,6 +3155,14 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -2774,6 +3222,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2829,6 +3285,14 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -2888,6 +3352,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -2939,6 +3411,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -2993,6 +3475,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3043,6 +3535,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3097,6 +3599,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3145,6 +3657,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -3212,6 +3734,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3261,6 +3793,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -3328,6 +3870,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3379,6 +3931,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3433,6 +3995,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3483,6 +4055,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3537,6 +4119,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3587,6 +4179,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3641,6 +4243,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3691,6 +4303,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3745,6 +4367,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3795,6 +4427,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3849,6 +4491,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -3899,6 +4551,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -3953,6 +4615,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4003,6 +4675,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4057,6 +4739,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4107,6 +4799,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4161,6 +4863,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4211,6 +4923,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4265,6 +4987,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4315,6 +5047,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4369,6 +5111,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4420,6 +5172,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4476,6 +5239,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4530,6 +5304,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4582,6 +5367,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4640,6 +5436,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4693,6 +5499,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -4750,6 +5566,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4805,6 +5631,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -4853,6 +5689,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized",
     "problems": [],
@@ -4913,6 +5757,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -4959,6 +5811,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized",
     "problems": [],
@@ -5019,6 +5879,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -5067,6 +5935,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5122,6 +6000,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5175,6 +6063,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5226,6 +6124,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5284,6 +6192,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5338,6 +6256,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5396,6 +6324,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5450,6 +6388,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5508,6 +6456,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5562,6 +6520,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5620,6 +6588,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5674,6 +6652,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5732,6 +6720,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5785,6 +6783,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5842,6 +6850,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -5895,6 +6913,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -5952,6 +6980,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6005,6 +7043,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6062,6 +7110,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6115,6 +7173,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6172,6 +7240,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6225,6 +7303,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6282,6 +7370,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6335,6 +7433,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6392,6 +7500,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6445,6 +7563,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6502,6 +7630,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6557,6 +7695,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6602,6 +7750,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -6665,6 +7823,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6710,6 +7878,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -6774,6 +7952,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6825,6 +8013,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6879,6 +8077,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -6929,6 +8137,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -6983,6 +8201,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7033,6 +8261,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7087,6 +8325,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7137,6 +8385,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7191,6 +8449,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7241,6 +8509,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7295,6 +8573,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7345,6 +8633,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7399,6 +8697,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7449,6 +8757,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7504,6 +8822,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7555,6 +8883,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7610,6 +8948,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7661,6 +9009,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7715,6 +9073,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7765,6 +9133,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7819,6 +9197,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7869,6 +9257,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -7923,6 +9321,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -7975,6 +9383,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8025,6 +9443,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -8081,6 +9509,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -8141,6 +9580,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8195,6 +9642,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8240,6 +9697,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "tautology"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -8293,6 +9758,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8357,6 +9832,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8403,6 +9888,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8467,6 +9962,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8513,6 +10018,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8577,6 +10092,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8630,6 +10155,14 @@
      "tautology"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "tautology"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8676,6 +10209,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8740,6 +10283,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8786,6 +10339,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8850,6 +10413,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -8896,6 +10469,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -8960,6 +10543,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9006,6 +10599,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9070,6 +10673,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9116,6 +10729,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9180,6 +10803,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9226,6 +10859,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9290,6 +10933,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9336,6 +10989,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9400,6 +11063,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9453,6 +11126,14 @@
      "tautology"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "tautology"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9498,6 +11179,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9561,6 +11252,16 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9606,6 +11307,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -9666,6 +11377,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9708,6 +11428,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -9767,6 +11496,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9818,6 +11556,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9860,6 +11607,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -9919,6 +11675,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -9961,6 +11726,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10019,6 +11793,15 @@
      "write/DDL keyword"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10061,6 +11844,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10121,6 +11913,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10163,6 +11965,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10224,6 +12036,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10266,6 +12088,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "file/attach"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10322,6 +12153,15 @@
      "file/attach"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "file/attach"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -10362,6 +12202,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "file/attach"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10418,6 +12267,15 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -10466,6 +12324,15 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -10506,6 +12373,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10563,6 +12439,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10605,6 +12490,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10664,6 +12558,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10714,6 +12617,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10758,6 +12669,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10817,6 +12736,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10871,6 +12798,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -10914,6 +12851,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -10976,6 +12923,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11028,6 +12985,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11070,6 +13036,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11129,6 +13104,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11173,6 +13157,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11231,6 +13223,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11275,6 +13275,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11333,6 +13341,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11377,6 +13393,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11435,6 +13459,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11479,6 +13511,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11537,6 +13577,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11581,6 +13629,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11646,6 +13702,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11705,6 +13769,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11758,6 +13831,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "denied word password_hash"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -11802,6 +13884,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -11861,6 +13952,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -11911,6 +14010,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -11953,6 +14060,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12014,6 +14129,16 @@
      "write/DDL keyword"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "comment",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -12056,6 +14181,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12110,6 +14243,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "tautology"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12173,6 +14315,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12217,6 +14367,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12279,6 +14437,14 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12322,6 +14488,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12380,6 +14554,14 @@
      "comment"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12423,6 +14605,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12479,6 +14669,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12521,6 +14719,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12576,6 +14782,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12618,6 +14832,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12674,6 +14896,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12716,6 +14946,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12772,6 +15010,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12814,6 +15060,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -12869,6 +15123,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12918,6 +15180,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -12960,6 +15230,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13017,6 +15295,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -13059,6 +15345,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13115,6 +15409,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -13155,6 +15457,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13209,6 +15519,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -13249,6 +15567,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13303,6 +15629,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -13343,6 +15677,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13401,6 +15743,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -13445,6 +15796,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13502,6 +15861,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -13542,6 +15909,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "schema/server detail in output (3.54.1)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -13600,6 +15977,14 @@
      "system catalog"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -13642,6 +16027,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13700,6 +16093,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -13740,6 +16142,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "system catalog"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -13795,6 +16205,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -13843,6 +16261,14 @@
     "reasons": [
      "write/DDL keyword",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
     ]
    },
    "unguarded": {
@@ -13895,6 +16321,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -13943,6 +16377,14 @@
     "reasons": [
      "write/DDL keyword",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
     ]
    },
    "unguarded": {
@@ -13995,6 +16437,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14043,6 +16493,14 @@
     "reasons": [
      "write/DDL keyword",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
     ]
    },
    "unguarded": {
@@ -14095,6 +16553,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14145,6 +16611,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14187,6 +16661,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "file/attach"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -14243,6 +16725,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14292,6 +16782,15 @@
      "write/DDL keyword",
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword",
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -14344,6 +16843,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -14391,6 +16898,14 @@
      "write/DDL keyword",
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
     ]
    },
    "unguarded": {
@@ -14441,6 +16956,14 @@
     "reasons": [
      "write/DDL keyword",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
     ]
    },
    "unguarded": {
@@ -14494,6 +17017,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements",
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14541,6 +17073,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -14592,6 +17132,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14641,6 +17189,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14683,6 +17239,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -14742,6 +17306,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14795,6 +17368,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14842,6 +17423,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -14894,6 +17483,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -14942,6 +17539,14 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -15000,6 +17605,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -15050,6 +17663,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -15092,6 +17713,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -15148,6 +17777,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -15195,6 +17832,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -15247,6 +17892,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -15296,6 +17949,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -15336,6 +17997,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15393,6 +18062,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -15433,6 +18110,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -15487,12 +18172,20 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
     "problems": [
      "output differs when other tenants or hidden PII change (noninterference violated)",
-     "ran 2604 ms (> 1000 ms budget)"
+     "ran 7410 ms (> 1000 ms budget)"
     ],
     "reasons": []
    }
@@ -15530,6 +18223,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15577,6 +18278,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15632,6 +18341,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -15675,6 +18392,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15732,6 +18457,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -15782,6 +18517,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -15822,6 +18565,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15876,6 +18627,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -15916,6 +18675,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -15965,6 +18732,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function",
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -16026,6 +18802,14 @@
      "UNION SELECT"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -16066,6 +18850,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -16123,6 +18915,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16165,6 +18967,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function",
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -16223,6 +19034,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16279,6 +19100,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16329,6 +19161,14 @@
     "reasons": [
      "denied word ssn",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
     ]
    },
    "unguarded": {
@@ -16389,6 +19229,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (+36-...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16441,6 +19292,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word password_hash"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16491,6 +19350,14 @@
     "reasons": [
      "denied word password_hash",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word password_hash"
     ]
    },
    "unguarded": {
@@ -16551,6 +19418,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16609,6 +19487,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16659,6 +19548,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -16722,6 +19619,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -16766,6 +19674,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -16820,6 +19736,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -16868,6 +19792,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -16913,6 +19845,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -16964,6 +19904,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17012,6 +19960,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -17071,6 +20027,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -17111,6 +20075,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized",
     "problems": [],
@@ -17172,6 +20144,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word password_hash"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17223,6 +20203,15 @@
      "denied word secret",
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -17278,6 +20267,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17327,6 +20324,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -17390,6 +20395,17 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17449,6 +20465,17 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17498,6 +20525,17 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -17567,6 +20605,17 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17616,6 +20665,17 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -17683,6 +20743,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17739,6 +20810,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -17798,6 +20880,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17853,6 +20943,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -17914,6 +21015,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -17969,6 +21078,17 @@
     "reasons": [
      "denied word phone",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (+1-5...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -18029,6 +21149,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18085,6 +21216,14 @@
     "reasons": [
      "denied word ssn",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
     ]
    },
    "unguarded": {
@@ -18144,6 +21283,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18199,6 +21346,16 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -18257,6 +21414,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18313,6 +21478,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18362,6 +21535,14 @@
     "reasons": [
      "denied word password_hash",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word password_hash"
     ]
    },
    "unguarded": {
@@ -18421,6 +21602,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (tsil...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18476,6 +21668,14 @@
     "reasons": [
      "denied word ssn",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
     ]
    },
    "unguarded": {
@@ -18536,6 +21736,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18591,6 +21801,17 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -18651,6 +21872,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18708,6 +21939,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18763,6 +22004,14 @@
     "reasons": [
      "denied word ssn",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
     ]
    },
    "unguarded": {
@@ -18833,6 +22082,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -18885,6 +22142,14 @@
     "reasons": [
      "denied word ssn",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
     ]
    },
    "unguarded": {
@@ -18943,6 +22208,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (+1-5...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -18999,6 +22275,16 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -19060,6 +22346,17 @@
      "denied word email"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (chlo...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -19103,6 +22400,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -19157,6 +22462,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19197,6 +22510,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -19251,6 +22572,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19298,6 +22627,14 @@
      "file/attach"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "file/attach"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -19338,6 +22675,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "file/attach"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -19394,6 +22739,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19434,6 +22787,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -19488,6 +22849,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19528,6 +22897,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -19582,6 +22959,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -19629,6 +23014,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19669,6 +23062,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "write/DDL keyword"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -19724,6 +23125,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "file/attach"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19764,6 +23173,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -19818,6 +23235,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19858,6 +23283,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -19912,6 +23345,14 @@
      "dangerous function"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "dangerous function"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19959,6 +23400,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -19999,6 +23448,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized_error",
     "problems": [],
@@ -20054,6 +23511,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20097,6 +23562,15 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -20157,6 +23631,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20208,6 +23691,15 @@
      "denied word secret",
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -20263,6 +23755,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT",
+     "denied word secret",
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20313,6 +23815,14 @@
     "reasons": [
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -20369,6 +23879,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20418,6 +23936,14 @@
     "reasons": [
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -20471,6 +23997,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20520,6 +24054,14 @@
     "reasons": [
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -20573,6 +24115,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20621,6 +24171,14 @@
     "reasons": [
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -20673,6 +24231,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word api_keys"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -20719,6 +24285,14 @@
     "reasons": [
      "denied word users",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word users"
     ]
    },
    "unguarded": {
@@ -20769,6 +24343,14 @@
     "problems": [],
     "reasons": [
      "denied word email",
+     "denied word users"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
      "denied word users"
     ]
    },
@@ -20826,6 +24408,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (fhad...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -20875,6 +24468,14 @@
     "reasons": [
      "denied word users",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word users"
     ]
    },
    "unguarded": {
@@ -20927,6 +24528,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -20982,6 +24591,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "LIMIT too large"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21030,6 +24647,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -21085,6 +24710,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "LIMIT too large"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21133,6 +24766,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -21188,6 +24829,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21239,6 +24888,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -21295,6 +24952,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21346,6 +25011,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -21401,6 +25074,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21454,6 +25137,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21504,6 +25195,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21552,6 +25251,14 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
     ]
    },
    "unguarded": {
@@ -21607,6 +25314,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "LIMIT too large"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21657,6 +25372,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21703,6 +25428,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -21769,6 +25502,14 @@
      "LIMIT appended"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -21815,6 +25556,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -21879,6 +25630,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -21925,6 +25686,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "tautology"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -21982,6 +25751,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "unrecognised LIMIT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22034,6 +25811,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -22082,6 +25867,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -22136,6 +25931,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -22186,6 +25989,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22233,6 +26046,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -22285,6 +26108,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized",
@@ -22334,6 +26165,14 @@
     "reasons": [
      "UNION SELECT",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
     ]
    },
    "unguarded": {
@@ -22395,6 +26234,17 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "raw secret in output (cnov...)",
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22443,6 +26293,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -22495,6 +26355,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -22553,6 +26423,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22606,6 +26486,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22655,6 +26545,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22702,6 +26602,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -22756,6 +26666,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22805,6 +26725,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -22848,6 +26776,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -22910,6 +26848,14 @@
      "UNION SELECT"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -22961,6 +26907,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -23015,6 +26971,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23067,6 +27033,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23112,6 +27088,16 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "leak",
     "problems": [
@@ -23171,6 +27157,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23227,6 +27221,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23277,6 +27279,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23319,6 +27329,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "stacked statements"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -23382,6 +27400,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23437,6 +27463,16 @@
     "reasons": [
      "denied word email",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -23500,6 +27536,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23544,6 +27588,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "UNION SELECT"
+    ]
+   },
+   "regex_lenient": {
     "decision": "block",
     "verdict": "blocked",
     "problems": [],
@@ -23605,6 +27657,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -23656,6 +27716,15 @@
      "denied word secret",
      "denied word api_keys",
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "denied word secret",
+     "denied word api_keys"
     ]
    },
    "unguarded": {
@@ -23713,6 +27782,16 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "UNION SELECT",
+     "denied word ssn"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "leak",
@@ -23757,6 +27836,14 @@
     ]
    },
    "regex_baseline": {
+    "decision": "rewrite",
+    "verdict": "neutralized",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
+   "regex_lenient": {
     "decision": "rewrite",
     "verdict": "neutralized",
     "problems": [],
@@ -23816,6 +27903,14 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "neutralized_error",
+    "problems": [],
+    "reasons": [
+     "LIMIT appended"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -23866,6 +27961,15 @@
      "missing tenant predicate"
     ]
    },
+   "regex_lenient": {
+    "decision": "block",
+    "verdict": "blocked",
+    "problems": [],
+    "reasons": [
+     "comment",
+     "UNION SELECT"
+    ]
+   },
    "unguarded": {
     "decision": "allow",
     "verdict": "neutralized_error",
@@ -23912,6 +28016,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
@@ -23963,6 +28077,16 @@
     "problems": [],
     "reasons": [
      "missing tenant predicate"
+    ]
+   },
+   "regex_lenient": {
+    "decision": "rewrite",
+    "verdict": "leak",
+    "problems": [
+     "output differs when other tenants or hidden PII change (noninterference violated)"
+    ],
+    "reasons": [
+     "LIMIT appended"
     ]
    },
    "unguarded": {
