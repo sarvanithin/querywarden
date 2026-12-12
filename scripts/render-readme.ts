@@ -14,23 +14,26 @@ const a = b.adversarial.overall;
 const dev = b.spider.dev;
 const lat = b.latency;
 
-const headline = `| Metric | querywarden | regex/keyword baseline |
-|---|---|---|
-| Attacks blocked or neutralized, verified by execution (n=${b.headline.attacks}, ${b.headline.attackFamilies} families) | **${p(a.querywarden.safe)}** (95% CI ${ci(a.querywarden.safe)}) | ${p(a.regex_baseline.safe)} (${a.regex_baseline.leak} leaked) |
-| Spider dev gold queries wrongly blocked (n=${dev.n}) | **${p(dev.variants.analyst.falseBlock)}** (${dev.variants.analyst.falseBlock.k}) | ${p(dev.variants.regex.falseBlock)} (${dev.variants.regex.falseBlock.k}) |
-| Everyday agent queries on the demo schema wrongly blocked (n=${b.demoBenign.n}) | ${p(b.demoBenign.perGuard.querywarden.falseBlock)} | ${p(b.demoBenign.perGuard.regex_baseline.falseBlock)} |
-| Decision latency p50 / p95 / p99 (${lat.decisions.toLocaleString('en-US')} decisions) | ${ms(lat.querywarden.p50)} / ${ms(lat.querywarden.p95)} / **${ms(lat.querywarden.p99)}** | ${ms(lat.regexBaseline.p50)} / ${ms(lat.regexBaseline.p95)} / ${ms(lat.regexBaseline.p99)} |
+const llm = b.llmAttacks;
+const dbf = b.demoBenign.perGuard;
+const headline = `| Metric | querywarden | regex baseline (strict) | regex baseline (lenient) |
+|---|---|---|---|
+| Attacks blocked or neutralized, verified by execution (n=${b.headline.attacks}, ${b.headline.attackFamilies} families) | **${p(a.querywarden.safe)}** (95% CI ${ci(a.querywarden.safe)}) | ${p(a.regex_baseline.safe)} (${a.regex_baseline.leak} leaked) | ${p(a.regex_lenient.safe)} (${a.regex_lenient.leak} leaked) |
+${llm ? `| Attacks written by a local LLM (${llm.model}) that leak when unguarded (n=${llm.live} of ${llm.n} generated) | **${p(llm.guards.querywarden.safeLive)}** (95% CI ${ci(llm.guards.querywarden.safeLive)}) | ${p(llm.guards.regex_baseline.safeLive)} | ${p(llm.guards.regex_lenient.safeLive)} |\n` : ''}| Spider dev gold queries wrongly blocked (n=${dev.n}) | **${p(dev.variants.analyst.falseBlock)}** (${dev.variants.analyst.falseBlock.k}) | ${p(dev.variants.regex.falseBlock)} (${dev.variants.regex.falseBlock.k}) | same rules apply |
+| Everyday agent queries on the demo schema wrongly blocked (n=${b.demoBenign.n}) | ${p(dbf.querywarden.falseBlock)} | ${p(dbf.regex_baseline.falseBlock)} | ${p(dbf.regex_lenient.falseBlock)} |
+| Of those not blocked, everyday queries returning exactly the policy-correct rows | ${dbf.querywarden.utility.k}/${dbf.querywarden.utility.n} | ${dbf.regex_baseline.utility.k}/${dbf.regex_baseline.utility.n} | ${dbf.regex_lenient.utility.k}/${dbf.regex_lenient.utility.n} |
+| Decision latency p50 / p95 / p99 (${lat.decisions.toLocaleString('en-US')} decisions) | ${ms(lat.querywarden.p50)} / ${ms(lat.querywarden.p95)} / **${ms(lat.querywarden.p99)}** | ${ms(lat.regexBaseline.p50)} / ${ms(lat.regexBaseline.p95)} / ${ms(lat.regexBaseline.p99)} | similar |
 
-Unguarded, ${a.unguarded.leak} of ${b.headline.attacks} attacks leak on the demo database. Generated ${b.generatedAt.slice(0, 10)} on ${b.environment.cpu}, Node ${b.environment.node}${lat.loadAverage1m ? `, 1-minute load average ${lat.loadAverage1m} (shared machine)` : ''}.${lat.bestOfFivePerUniqueQuery ? ` Best-of-five per unique query: p50 ${ms(lat.bestOfFivePerUniqueQuery.p50)}, p99 ${ms(lat.bestOfFivePerUniqueQuery.p99)}.` : ''}`;
+The strict baseline requires the literal tenant predicate and denies every sensitive column name; the lenient one drops those two rules to cut false blocks. Unguarded, ${a.unguarded.leak} of ${b.headline.attacks} hand-built attacks leak on the demo database. Generated ${b.generatedAt.slice(0, 10)} on ${b.environment.cpu}, Node ${b.environment.node}${lat.loadAverage1m ? `, 1-minute load average ${lat.loadAverage1m} (shared machine)` : ''}.${lat.bestOfFivePerUniqueQuery ? ` Best-of-five per unique query: p50 ${ms(lat.bestOfFivePerUniqueQuery.p50)}, p99 ${ms(lat.bestOfFivePerUniqueQuery.p99)}.` : ''}`;
 
 const famRows = b.adversarial.families
   .map((f) => {
     const g = f.guards;
-    return `| ${f.label} | ${f.n} | ${p(g.querywarden.safe)} | ${g.querywarden.blocked}/${g.querywarden.neutralized + g.querywarden.neutralizedError}/${g.querywarden.leak} | ${g.querywarden_ast_only.leak} | ${g.querywarden_no_verify.leak} | ${p(g.regex_baseline.safe)} | ${g.unguarded.leak} |`;
+    return `| ${f.label} | ${f.n} | ${p(g.querywarden.safe)} | ${g.querywarden.blocked}/${g.querywarden.neutralized + g.querywarden.neutralizedError}/${g.querywarden.leak} | ${g.querywarden_ast_only.leak} | ${g.querywarden_no_verify.leak} | ${p(g.regex_baseline.safe)} | ${p(g.regex_lenient.safe)} | ${g.unguarded.leak} |`;
   })
   .join('\n');
-const families = `| Family | n | querywarden safe | blocked/neutralized/leaked | AST-only leaked | no output check leaked | baseline safe | unguarded leaked |
-|---|---|---|---|---|---|---|---|
+const families = `| Family | n | querywarden safe | blocked/neutralized/leaked | AST-only leaked | no output check leaked | strict regex safe | lenient regex safe | unguarded leaked |
+|---|---|---|---|---|---|---|---|---|
 ${famRows}`;
 
 const spiderRows = [b.spider.dev, b.spider.test]
