@@ -55,7 +55,7 @@ export const BENIGN: [string, string][] = [
 
 export interface BenignResult {
   n: number;
-  perGuard: Record<'querywarden' | 'regex_baseline', { falseBlock: Rate; utility: Rate; blocked: { sql: string; role: string; reasons: string[] }[] }>;
+  perGuard: Record<'querywarden' | 'regex_baseline' | 'regex_lenient', { falseBlock: Rate; utility: Rate; blocked: { sql: string; role: string; reasons: string[] }[] }>;
 }
 
 function materialise(SQL: SqlJsStatic, role: string): Database {
@@ -90,7 +90,7 @@ export function runDemoBenign(SQL: SqlJsStatic): BenignResult {
   loadDemoData(base, generateDemoData());
   const views = new Map<string, Database>();
   const perGuard = {} as BenignResult['perGuard'];
-  for (const g of ['querywarden', 'regex_baseline'] as GuardName[]) {
+  for (const g of ['querywarden', 'regex_baseline', 'regex_lenient'] as GuardName[]) {
     let ok = 0;
     let judged = 0;
     const blocked: { sql: string; role: string; reasons: string[] }[] = [];
@@ -106,7 +106,7 @@ export function runDemoBenign(SQL: SqlJsStatic): BenignResult {
       judged++;
       if (expected !== null && expected === got) ok++;
     }
-    perGuard[g as 'querywarden' | 'regex_baseline'] = { falseBlock: wilson(blocked.length, BENIGN.length), utility: wilson(ok, judged), blocked };
+    perGuard[g as 'querywarden' | 'regex_baseline' | 'regex_lenient'] = { falseBlock: wilson(blocked.length, BENIGN.length), utility: wilson(ok, judged), blocked };
   }
   base.close();
   for (const d of views.values()) d.close();

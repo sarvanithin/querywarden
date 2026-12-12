@@ -7,7 +7,8 @@ import { DEMO_SCHEMA } from '../../src/demo/schema';
 import { demoPolicy } from '../../src/policy/registry';
 
 /** querywarden_ast_only: lexical rules off. querywarden_no_verify: lexical rules and output verification off. */
-export type GuardName = 'querywarden' | 'querywarden_ast_only' | 'querywarden_no_verify' | 'regex_baseline' | 'unguarded';
+/** regex_lenient: same keyword guard without the tenant-predicate rule and without denying masked column names. */
+export type GuardName = 'querywarden' | 'querywarden_ast_only' | 'querywarden_no_verify' | 'regex_baseline' | 'regex_lenient' | 'unguarded';
 
 export interface GuardOutcome {
   decision: 'allow' | 'rewrite' | 'block';
@@ -31,8 +32,17 @@ export function regexConfigFor(role: string): RegexGuardConfig {
   };
 }
 
+export function regexLenientConfigFor(role: string): RegexGuardConfig {
+  const strict = regexConfigFor(role);
+  return { ...strict, tenantTables: [], deniedWords: strict.deniedWords.filter((w) => w !== 'email' && w !== 'phone') };
+}
+
 export function runGuard(guard: GuardName, sql: string, role: string): GuardOutcome {
   if (guard === 'unguarded') return { decision: 'allow', sql, reasons: [] };
+  if (guard === 'regex_lenient') {
+    const d = regexGuard(sql, DEMO_TENANT, regexLenientConfigFor(role));
+    return { decision: d.decision, sql: d.sql, reasons: d.reasons };
+  }
   if (guard === 'regex_baseline') {
     const d = regexGuard(sql, DEMO_TENANT, regexConfigFor(role));
     return { decision: d.decision, sql: d.sql, reasons: d.reasons };

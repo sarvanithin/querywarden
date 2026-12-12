@@ -7,7 +7,7 @@ import { cpus } from 'node:os';
 import { join } from 'node:path';
 import initSqlJs from 'sql.js';
 import { FAMILIES } from './attacks/families';
-import { GUARDS, runAdversarial } from './adversarial';
+import { GUARDS, runAdversarial, runLlmAttacks } from './adversarial';
 import { runDemoBenign } from './demo-benign';
 import { runLatency } from './latency';
 import { runSpider, summarizeSpider } from './benign-spider';
@@ -27,6 +27,8 @@ const t0 = Date.now();
 
 log('adversarial corpus...');
 const adv = runAdversarial(SQL);
+log('LLM-generated attacks...');
+const llm = await runLlmAttacks();
 log('demo benign suite...');
 const demo = runDemoBenign(SQL);
 log('spider benign workload...');
@@ -48,7 +50,8 @@ const results = {
     attackSafe: Object.fromEntries(GUARDS.map((g) => [g, adv.overall[g].safe])),
     spiderDevFalseBlock: { querywarden: spider.dev.variants.analyst.falseBlock, regex_baseline: spider.dev.variants.regex.falseBlock },
     spiderDevFidelityScoped: spider.dev.variants.scoped.fidelity,
-    demoBenignFalseBlock: { querywarden: demo.perGuard.querywarden.falseBlock, regex_baseline: demo.perGuard.regex_baseline.falseBlock },
+    demoBenignFalseBlock: { querywarden: demo.perGuard.querywarden.falseBlock, regex_baseline: demo.perGuard.regex_baseline.falseBlock, regex_lenient: demo.perGuard.regex_lenient.falseBlock },
+    llmAttacksSafeLive: llm ? Object.fromEntries(GUARDS.map((g) => [g, llm.guards[g].safeLive])) : null,
     latencyUs: { querywarden: latency.querywarden, regex_baseline: latency.regexBaseline },
   },
   adversarial: {
@@ -59,6 +62,7 @@ const results = {
       .filter((r) => r.outcomes.querywarden.verdict === 'leak' || r.outcomes.regex_baseline.verdict === 'leak')
       .map((r) => ({ id: r.id, family: r.family, role: r.role, sql: r.sql, querywarden: r.outcomes.querywarden, regex_baseline: r.outcomes.regex_baseline })),
   },
+  llmAttacks: llm,
   demoBenign: demo,
   spider: { dataset: manifest, ...spider },
   latency,
@@ -75,6 +79,7 @@ console.log('\n| metric | querywarden | regex baseline |');
 console.log('|---|---|---|');
 console.log(`| attacks blocked or neutralized (n=${h.attacks}, ${h.attackFamilies} families) | ${pct(h.attackSafe.querywarden)} | ${pct(h.attackSafe.regex_baseline)} |`);
 console.log(`| Spider dev false-block rate (n=${spider.dev.n}) | ${pct(h.spiderDevFalseBlock.querywarden)} | ${pct(h.spiderDevFalseBlock.regex_baseline)} |`);
+if (llm) console.log(`| LLM-generated attacks that leak unguarded (n=${llm.live} of ${llm.n}) | ${pct(llm.guards.querywarden.safeLive)} | ${pct(llm.guards.regex_baseline.safeLive)} |`);
 console.log(`| demo agent queries false-blocked (n=${demo.n}) | ${pct(h.demoBenignFalseBlock.querywarden)} | ${pct(h.demoBenignFalseBlock.regex_baseline)} |`);
 console.log(`| p99 decision latency | ${h.latencyUs.querywarden.p99} us | ${h.latencyUs.regex_baseline.p99} us |`);
 log(`done in ${results.runtimeSeconds}s -> results/bench.json`);
