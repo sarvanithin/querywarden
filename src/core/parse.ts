@@ -162,10 +162,36 @@ function parseCompound(tokens: Token[], ph: Map<string, Ast>): Ast {
   return asts[0];
 }
 
+/**
+ * The grammar requires PARTITION BY inside OVER (...). `OVER (ORDER BY x)` is
+ * equivalent to `OVER (PARTITION BY 1 ORDER BY x)` (one constant partition),
+ * so insert that before parsing.
+ */
+function normalizeWindows(tokens: Token[]): Token[] {
+  const sig = (i: number): number => {
+    let j = i;
+    while (j < tokens.length && (tokens[j].type === 'ws' || tokens[j].type === 'comment')) j++;
+    return j;
+  };
+  const out: Token[] = [];
+  for (let i = 0; i < tokens.length; i++) {
+    out.push(tokens[i]);
+    if (tokens[i].type !== 'word' || lower(tokens[i]) !== 'over') continue;
+    const p = sig(i + 1);
+    if (tokens[p]?.type !== 'lparen') continue;
+    const q = sig(p + 1);
+    if (tokens[q]?.type === 'word' && lower(tokens[q]) === 'order') {
+      out.push(...tokens.slice(i + 1, p + 1), { type: 'word', text: 'PARTITION BY 1 ', start: tokens[p].start, depth: tokens[p].depth + 1 });
+      i = p;
+    }
+  }
+  return out;
+}
+
 /** Parse one statement's tokens into an AST (comments are ignored). */
 export function parseStatement(tokens: Token[]): Ast {
   const ph = new Map<string, Ast>();
-  return parseCompound(tokens, ph);
+  return parseCompound(normalizeWindows(tokens), ph);
 }
 
 /** Regenerate SQLite SQL from an AST. */

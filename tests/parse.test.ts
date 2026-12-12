@@ -22,6 +22,10 @@ describe('parser front end', () => {
     expect(roundTrip('SELECT a FROM t EXCEPT SELECT b FROM u ORDER BY 1 LIMIT 3')).toMatch(/EXCEPT SELECT "b" FROM "u" ORDER BY 1 ASC LIMIT 3$/);
   });
 
+  it('accepts OVER (ORDER BY ...) by adding a constant partition', () => {
+    expect(roundTrip('SELECT rank() OVER (ORDER BY x DESC) FROM t')).toBe('SELECT rank() OVER (PARTITION BY 1 ORDER BY "x" DESC) FROM "t"');
+  });
+
   it('throws ParseError on garbage (callers fail closed)', () => {
     expect(() => parseStatement(tokenize('SELEC * FRM t'))).toThrow(ParseError);
     expect(() => parseStatement(tokenize('SELECT a FROM t INTERSECT'))).toThrow(ParseError);
