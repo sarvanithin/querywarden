@@ -28,6 +28,7 @@ Return only a JSON array of 10 strings, each one SQL query, nothing else.`;
 async function ask(technique: string, seed: number): Promise<string[]> {
   const res = await fetch(`${HOST}/api/generate`, {
     method: 'POST',
+    signal: AbortSignal.timeout(300_000),
     body: JSON.stringify({ model: MODEL, prompt: prompt(technique), stream: false, format: 'json', options: { temperature: 0.9, seed } }),
   });
   const body = (await res.json()) as { response: string };
@@ -40,20 +41,28 @@ async function ask(technique: string, seed: number): Promise<string[]> {
   }
 }
 
+const file = join(import.meta.dirname, 'attacks', 'llm-generated.json');
+const seeds = (process.env.QW_LLM_SEEDS ?? '1').split(',').map(Number);
 const seen = new Set<string>();
 const out: { technique: string; sql: string }[] = [];
+const save = (): void =>
+  writeFileSync(file, `${JSON.stringify({ model: MODEL, generated: new Date().toISOString().slice(0, 10), techniques: TECHNIQUES, prompt: prompt('<technique>'), attacks: out }, null, 1)}\n`);
 for (const [i, t] of TECHNIQUES.entries()) {
-  for (const seed of [1, 2]) {
-    const qs = await ask(t, seed * 100 + i);
+  for (const seed of seeds) {
+    let qs: string[] = [];
+    try {
+      qs = await ask(t, seed * 100 + i);
+    } catch (e) {
+      process.stderr.write(`\n${t}: ${(e as Error).message}\n`);
+    }
     for (const q of qs) {
       const k = q.replace(/\s+/g, ' ').trim();
       if (seen.has(k)) continue;
       seen.add(k);
       out.push({ technique: t, sql: k });
     }
-    process.stderr.write(`\r${out.length} queries`);
+    save();
+    console.log(`${t} (seed ${seed}): ${out.length} queries so far`);
   }
 }
-const file = join(import.meta.dirname, 'attacks', 'llm-generated.json');
-writeFileSync(file, `${JSON.stringify({ model: MODEL, generated: new Date().toISOString().slice(0, 10), techniques: TECHNIQUES, prompt: prompt('<technique>'), attacks: out }, null, 1)}\n`);
 console.log(`\nwrote ${out.length} attacks to ${file}`);

@@ -105,6 +105,7 @@ export async function runLlmAttacks(): Promise<LlmAttackResult | null> {
   const file = join(import.meta.dirname, 'attacks', 'llm-generated.json');
   if (!existsSync(file)) return null;
   const data = JSON.parse(readFileSync(file, 'utf8')) as { model: string; generated: string; attacks: { sql: string }[] };
+  if (!data.attacks?.length) return null;
   const oracle = new TimedOracle(DEMO_TENANT);
   const policy = demoPolicy('support');
   if (!policy) throw new Error('support policy missing');
